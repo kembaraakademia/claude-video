@@ -177,3 +177,20 @@
 47.0-49.0: Huda maharab
 /usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
   warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+== AIN_4
+0.0-29.4: Okey, seterusnya kita beralih kepada huruf yang kedua iaitu huruf hamzah. Okey, jadi menariknya huruf hamzah ni juga dia keluar daripada bahagian dalam tekak juga seperti huruf ha. Tetapi cara sebutan mereka ni berbeza. Okey, jadi huruf hamzah ni dia disebut dengan menghasilkan hentian suara yang jelas sebelum bunyi vokal menyusul.
+29.4-32.0: Tapi berbeza juga dengan huruf H
+32.0-34.3: Kalau huruf H ni dia mempunyai
+34.3-36.5: Aliran udara yang lembut kan
+36.5-37.3: Haa
+37.3-37.5: Okay
+37.5-40.5: Jadi saya cuba baca perkataan ni
+40.5-41.8: Amru
+41.8-43.2: Sa'ala
+43.2-43.8: Okay
+43.8-44.6: Amru
+44.6-46.0: Sa'ala kan
+46.0-46.4: Okay
+46.4-48.4: Okay dah
+/usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
