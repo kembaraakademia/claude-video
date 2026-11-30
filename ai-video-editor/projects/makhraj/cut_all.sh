@@ -5,7 +5,7 @@ R=raw_footage/ain_alyaa
 O=projects/makhraj/tight
 T=projects/makhraj/transcript
 ARGS="--quiet-db 22 --max-gap 0.4 --keep-gap 0.18"
-cut() { python3 tools/cut_pauses.py "$R/$1" "$O/$2.mp4" --words "$T/$2.json" $ARGS --drop "$3" | head -1; }
+cut() { python3 tools/cut_pauses.py "$R/$1" "$O/$2.mp4" --words "$T/$2.json" $ARGS --drop "$3" > "$O/$2.log" 2>&1; head -1 "$O/$2.log"; }
 # repeated readings / long drills shortened / slips (source seconds)
 cut Permulaan.mp4 Permulaan "133.4-135.15,141.2-148.4,157.15-159.6,165.45-174.6,198.55-201.7,241.75-243.6,273.5-276.15,282.5-287.2,298.7-301.3,304.6-313.2,377.05-379.85"
 cut AIN_1 AIN_1 ""

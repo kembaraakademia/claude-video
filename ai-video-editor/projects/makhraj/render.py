@@ -267,74 +267,97 @@ def split_amount(t):
     return k
 
 
+PANEL_X0, PANEL_X1 = 1100, 1824
+PANEL_W = PANEL_X1 - PANEL_X0
+PANEL_MAXH = 888
+
+
+def panel_content(ev, t):
+    """Draw a panel's content on a transparent layer; returns (layer, used_height)."""
+    pw = PANEL_W
+    layer = Image.new("RGBA", (pw, PANEL_MAXH), (0, 0, 0, 0))
+    cx = pw / 2
+    top = 26
+    if ev.get("title"):
+        rb = ribbon(ev["title"], 38)
+        layer.alpha_composite(rb, (int(cx - rb.width / 2), top))
+        top += rb.height + 18
+    local = t - ev["t0"]
+    kind = ev["kind"]
+    y = top
+    if kind == "image":
+        im = asset(ev["asset"], pw - 60, PANEL_MAXH - top - 40)
+        kb = 1.0 + 0.04 * clamp(local / max(1.0, ev["t1"] - ev["t0"]))
+        im2 = im.resize((round(im.width * kb), round(im.height * kb)), Image.BICUBIC) if kb > 1.001 else im
+        ox = int(cx - im2.width / 2)
+        layer.alpha_composite(amul(im2, ease(local / 0.6)), (ox, y))
+        if ev.get("dot"):
+            fx, fy = ev["dot"]
+            dx, dy = ox + fx * im2.width, y + fy * im2.height
+            ph_ = (local * 1.4) % 1
+            d = ImageDraw.Draw(layer)
+            rr = 16 + 40 * ph_
+            d.ellipse((dx - rr, dy - rr, dx + rr, dy + rr), outline=(230, 60, 120, int(230 * (1 - ph_))), width=5)
+            d.ellipse((dx - 10, dy - 10, dx + 10, dy + 10), fill=(230, 60, 120, 255))
+        y += im2.height
+    elif kind == "list":
+        for (ts, num, name, sub, letters) in ev["items"]:
+            row = list_row(num, name, sub, letters, pw - 60)
+            if ts is not None and t >= ts:
+                p = eout((t - ts) / 0.45)
+                layer.alpha_composite(amul(row, p), (int(30 + (1 - p) * 60), y))
+            y += row.height + 12
+    elif kind == "words":
+        n = len(ev["words"])
+        cols = min(n, 2)
+        cw = (pw - 60 - (cols - 1) * 20) // cols
+        for i, (ts, ar, lat, mean) in enumerate(ev["words"]):
+            wc = word_card(ar, lat, mean, cw)
+            col, row_ = i % cols, i // cols
+            wy = top + 10 + row_ * (wc.height - 20)
+            if ts is not None and t >= ts:
+                p = (t - ts) / 0.45
+                sc = 0.8 + 0.2 * back(p, 2)
+                w2 = wc.resize((round(wc.width * sc), round(wc.height * sc)), Image.BICUBIC)
+                wx = 30 + col * (cw + 20) + cw / 2
+                layer.alpha_composite(amul(w2, clamp(p * 2)), (int(wx - w2.width / 2 - 10), int(wy + (wc.height - w2.height) / 2)))
+            y = max(y, wy + wc.height)
+    elif kind == "points":
+        y += 6
+        for (ts, s_) in ev["points"]:
+            pt = point_row(s_, pw - 70)
+            if ts is not None and t >= ts:
+                p = eout((t - ts) / 0.4)
+                layer.alpha_composite(amul(pt, p), (int(35 + (1 - p) * 50), y))
+            y += pt.height + 14
+        if ev.get("asset"):
+            im = asset(ev["asset"], pw - 80, PANEL_MAXH - y - 30)
+            if im.height > 120:
+                layer.alpha_composite(amul(im, ease((local - 0.4) / 0.6)), (int(cx - im.width / 2), y + 4))
+                y += im.height + 4
+    return layer, y + 26
+
+
+@lru_cache(None)
+def panel_height(i):
+    ev = TL["panels"][i]
+    _, h = panel_content(ev, ev["t1"] - 0.01)
+    return min(PANEL_MAXH, max(240, h))
+
+
 def draw_panel(canvas, t):
-    """Right-hand paper panel: poster crop / list / words / points (content.py 'panel' events)."""
-    for ev in TL["panels"]:
+    """Right-hand paper panel sized to its content, centred vertically."""
+    for i, ev in enumerate(TL["panels"]):
         a = win(t, ev["t0"], ev["t1"], 0.5, 0.4)
         if a <= 0:
             continue
-        x0, y0, x1, y1 = 1100, 96, 1824, 984
-        pw, ph = x1 - x0, y1 - y0
-        cx = (x0 + x1) / 2 + (1 - eout((t - ev["t0"]) / 0.7)) * 120
-        cy = (y0 + y1) / 2
-        card = rrect(pw, ph, 30, PAPER + (250,), GOLD + (255,), 3)
+        ph = panel_height(i)
+        cx = (PANEL_X0 + PANEL_X1) / 2 + (1 - eout((t - ev["t0"]) / 0.7)) * 120
+        cy = H / 2
+        card = rrect(PANEL_W, ph, 30, PAPER + (250,), GOLD + (255,), 3)
         paste(canvas, shadowed(card, 20, 0.3, 12), cx, cy, a)
-        top = y0 + 26
-        if ev.get("title"):
-            rb = ribbon(ev["title"], 38)
-            paste(canvas, rb, cx, top + rb.height / 2, a)
-            top += rb.height + 18
-        local = t - ev["t0"]
-        kind = ev["kind"]
-        if kind == "image":
-            im = asset(ev["asset"], pw - 60, y1 - top - 30)
-            kb = 1.0 + 0.04 * clamp(local / max(1.0, ev["t1"] - ev["t0"]))          # slow Ken Burns
-            iy = top + im.height * kb / 2 + 6
-            paste(canvas, im, cx, iy, a * ease(local / 0.6), kb)
-            if ev.get("dot"):                                                       # pulsing highlight
-                fx, fy = ev["dot"]
-                dx = cx - im.width * kb / 2 + fx * im.width * kb
-                dy = iy - im.height * kb / 2 + fy * im.height * kb
-                ph_ = (local * 1.4) % 1
-                d = ImageDraw.Draw(canvas)
-                rr = 16 + 40 * ph_
-                d.ellipse((dx - rr, dy - rr, dx + rr, dy + rr), outline=(230, 60, 120, int(230 * (1 - ph_) * a)), width=5)
-                d.ellipse((dx - 10, dy - 10, dx + 10, dy + 10), fill=(230, 60, 120, int(255 * a)))
-        elif kind == "list":                                                        # items build up on cue
-            y = top + 10
-            for (ts, num, name, sub, letters) in ev["items"]:
-                if t < ts:
-                    break
-                p = eout((t - ts) / 0.45)
-                row = list_row(num, name, sub, letters, pw - 60)
-                paste(canvas, row, cx + (1 - p) * 60, y + row.height / 2, a * p)
-                y += row.height + 12
-        elif kind == "words":
-            n = len(ev["words"])
-            cols = min(n, 2)
-            cw = (pw - 60 - (cols - 1) * 20) // cols
-            for i, (ts, ar, lat, mean) in enumerate(ev["words"]):
-                if t < ts:
-                    continue
-                p = (t - ts) / 0.45
-                wc = word_card(ar, lat, mean, cw)
-                col, row_ = i % cols, i // cols
-                wx = x0 + 30 + cw / 2 + col * (cw + 20)
-                wy = top + 20 + wc.height / 2 + row_ * (wc.height + 22)
-                paste(canvas, wc, wx, wy, a * clamp(p * 2), 0.8 + 0.2 * back(p, 2))
-        elif kind == "points":
-            y = top + 16
-            for (ts, s) in ev["points"]:
-                if t < ts:
-                    break
-                p = eout((t - ts) / 0.4)
-                pt = point_row(s, pw - 70)
-                paste(canvas, pt, cx + (1 - p) * 50, y + pt.height / 2, a * p)
-                y += pt.height + 14
-            if ev.get("asset"):
-                im = asset(ev["asset"], pw - 80, y1 - y - 30)
-                if im.height > 120:
-                    paste(canvas, im, cx, y + 10 + im.height / 2, a * ease((local - 0.4) / 0.6))
+        layer, _ = panel_content(ev, t)
+        paste(canvas, layer.crop((0, 0, PANEL_W, ph)), cx, cy, a)
 
 
 @lru_cache(None)
@@ -425,21 +448,26 @@ def draw_badge(canvas, t):
 
 
 def draw_captions(canvas, t):
+    k = split_amount(t)
+    cx = W / 2 + (560 - W / 2) * k
+    cy = 965 + (905 - 965) * k
     for g in TL["captions"]:
         if not (g["start"] <= t <= g["end"]):
             continue
         sprites = []
         for (w, ws, we) in g["words"]:
             col = GOLD_L if ws - 0.04 <= t <= we + 0.04 else WHITE
-            sprites.append((txt(w, F_SANS_SB, 44, col, pad=3), ws))
-        sp = 12
-        total = sum(s.width for s, _ in sprites) + sp * (len(sprites) - 1)
-        x = W / 2 - total / 2
-        for s, ws in sprites:
-            a = 1.0 if t >= ws - 0.05 else 0.0
-            if a:
-                paste(canvas, shadowed(s, 6, 0.85, 3), x + s.width / 2, 965, 1.0)
-            x += s.width + sp
+            sprites.append((txt(w, F_SANS_SB, 40, col, pad=3), ws))
+        sp = 11
+        total = sum(sp_.width for sp_, _ in sprites) + sp * (len(sprites) - 1)
+        ph = sprites[0][0].height + 16
+        a = ease((t - g["start"]) / 0.12) * ease((g["end"] - t) / 0.12)
+        pill = rrect(int(total + 48), ph, ph // 2, NAVY_D + (205,))
+        paste(canvas, pill, cx, cy, a)
+        x = cx - total / 2
+        for s_, ws in sprites:
+            paste(canvas, s_, x + s_.width / 2, cy, a * (1.0 if t >= ws - 0.05 else 0.4))
+            x += s_.width + sp
 
 
 # ---------------------------------------------------------------- interstitials
@@ -481,13 +509,24 @@ def draw_title(canvas, t, seg):
 
 
 @lru_cache(None)
+def glyph(ch, size, color):
+    """Arabic letter cropped to its real ink bounds (Amiri has very tall line metrics)."""
+    f = font(F_AR_BIG, size)
+    im = Image.new("RGBA", (size * 3, size * 3), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((size, size // 2), ch, font=f, fill=color, direction="rtl", language="ar")
+    return im.crop(im.getbbox())
+
+
+@lru_cache(None)
 def letter_box(ch, name):
     w, h = 400, 470
     im = rrect(w, h, 60, WHITE + (255,), GOLD + (255,), 4)
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((12, 12, w - 13, h - 13), 50, outline=GOLD + (120,), width=2)
-    L = txt(ch, F_AR_BIG, 280, NAVY)
-    im.alpha_composite(L, ((w - L.width) // 2, 10))
+    L = glyph(ch, 230, NAVY)
+    sc = min(250 / L.height, 290 / L.width)            # every letter fills the box the same way
+    L = L.resize((round(L.width * sc), round(L.height * sc)), Image.LANCZOS)
+    im.alpha_composite(L, ((w - L.width) // 2, max(20, (h - 110 - L.height) // 2 + 10)))
     rb = ribbon(name, 34)
     im.alpha_composite(rb, ((w - rb.width) // 2, h - rb.height - 30))
     return im
@@ -537,10 +576,12 @@ def render(t, frame, guides=False):
 
 
 # ---------------------------------------------------------------- driver
-def decode(path):
+def decode(path, inp=0.0, dur=None):
     w, h = K.size_of(path)
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(path), "-vf", f"fps={FPS},format=rgb24", "-f", "rawvideo",
-                          "-"], stdout=subprocess.PIPE)
+    cmd = ["ffmpeg", "-v", "error", "-ss", f"{inp:.3f}", "-i", str(path)]
+    if dur:
+        cmd += ["-t", f"{dur:.3f}"]
+    p = subprocess.Popen(cmd + ["-vf", f"fps={FPS},format=rgb24", "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
     n = w * h * 3
     while True:
         b = p.stdout.read(n)
@@ -552,9 +593,12 @@ def decode(path):
 
 def still(path, t):
     w, h = K.size_of(path)
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, t):.3f}", "-i", str(path), "-frames:v", "1",
-                          "-vf", "format=rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
-    return (w, h, raw[: w * h * 3])
+    for back_off in (0, 0.1, 0.3, 0.6):          # near a clip's end there may be no frame at t
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0, t - back_off):.3f}", "-i", str(path),
+                              "-frames:v", "1", "-vf", "format=rgb24", "-f", "rawvideo", "-"], capture_output=True).stdout
+        if len(raw) >= w * h * 3:
+            return (w, h, raw[: w * h * 3])
+    raise RuntimeError(f"no frame at {t} in {path}")
 
 
 def jobs():
@@ -565,7 +609,7 @@ def jobs():
         seg = TL["at"](t)
         if seg["kind"] == "clip":
             if cur is not seg:
-                cur, gen = seg, decode(seg["path"])
+                cur, gen = seg, decode(seg["path"], seg["inp"], seg["dur"] + 0.5)
             fr = next(gen, None) or last
             last = fr
             yield t, fr
@@ -597,7 +641,7 @@ def main():
         for ts in a.preview.split(","):
             t = float(ts)
             seg = TL["at"](t)
-            fr = still(seg["path"], t - seg["start"]) if seg["kind"] == "clip" else None
+            fr = still(seg["path"], seg["inp"] + t - seg["start"]) if seg["kind"] == "clip" else None
             render(t, _img(fr), a.guides).save(EXPORT / "qc" / f"makhraj_{t:06.1f}.jpg", quality=88)
             print("still", t, seg["kind"], seg.get("chapter", ""))
         return
