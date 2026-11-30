@@ -1,0 +1,532 @@
+{
+ "text": " Okay, untuk menghasilkan bunyi huruf ini, kita perlu mengangkat hujung lidah ke arah gigi atas untuk menyebutnya secara tebal dan berat. Macam dekat sini, kat gambar ni, dia dekat gigi. So, cuba awak baca contohnya dekat sini. Okay, zorfun, zohara, zolama. Okay, jadi dia ada sebutan tebal tu dekat zor tu kan. Okay.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 8.82,
+   "text": " Okay, untuk menghasilkan bunyi huruf ini, kita perlu mengangkat hujung lidah ke arah gigi atas untuk menyebutnya secara tebal dan berat.",
+   "tokens": [
+    50365,
+    1033,
+    11,
+    12711,
+    15330,
+    12438,
+    388,
+    5225,
+    6702,
+    8461,
+    2756,
+    2947,
+    7408,
+    11,
+    8965,
+    39779,
+    15330,
+    656,
+    20876,
+    2137,
+    29773,
+    10252,
+    545,
+    803,
+    15186,
+    71,
+    8741,
+    72,
+    412,
+    296,
+    12711,
+    1706,
+    1200,
+    5955,
+    7457,
+    907,
+    2419,
+    535,
+    2645,
+    3277,
+    5948,
+    267,
+    13,
+    50810
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 0.0,
+     "end": 0.4,
+     "probability": 0.2969438433647156
+    },
+    {
+     "word": " untuk",
+     "start": 0.56,
+     "end": 0.86,
+     "probability": 0.9991874098777771
+    },
+    {
+     "word": " menghasilkan",
+     "start": 0.86,
+     "end": 1.78,
+     "probability": 0.9991201162338257
+    },
+    {
+     "word": " bunyi",
+     "start": 1.78,
+     "end": 2.14,
+     "probability": 0.9913017153739929
+    },
+    {
+     "word": " huruf",
+     "start": 2.14,
+     "end": 2.46,
+     "probability": 0.9977860748767853
+    },
+    {
+     "word": " ini,",
+     "start": 2.46,
+     "end": 2.68,
+     "probability": 0.9680533409118652
+    },
+    {
+     "word": " kita",
+     "start": 2.84,
+     "end": 3.36,
+     "probability": 0.9896419644355774
+    },
+    {
+     "word": " perlu",
+     "start": 3.36,
+     "end": 3.68,
+     "probability": 0.9988868832588196
+    },
+    {
+     "word": " mengangkat",
+     "start": 3.68,
+     "end": 4.16,
+     "probability": 0.9908556342124939
+    },
+    {
+     "word": " hujung",
+     "start": 4.16,
+     "end": 4.56,
+     "probability": 0.9932177364826202
+    },
+    {
+     "word": " lidah",
+     "start": 4.56,
+     "end": 4.94,
+     "probability": 0.9970378279685974
+    },
+    {
+     "word": " ke",
+     "start": 4.94,
+     "end": 5.04,
+     "probability": 0.9974849224090576
+    },
+    {
+     "word": " arah",
+     "start": 5.04,
+     "end": 5.42,
+     "probability": 0.9993250370025635
+    },
+    {
+     "word": " gigi",
+     "start": 5.42,
+     "end": 6.1,
+     "probability": 0.9932693541049957
+    },
+    {
+     "word": " atas",
+     "start": 6.1,
+     "end": 6.6,
+     "probability": 0.9995646178722382
+    },
+    {
+     "word": " untuk",
+     "start": 6.6,
+     "end": 6.8,
+     "probability": 0.9637045860290527
+    },
+    {
+     "word": " menyebutnya",
+     "start": 6.8,
+     "end": 7.38,
+     "probability": 0.9924679398536682
+    },
+    {
+     "word": " secara",
+     "start": 7.38,
+     "end": 7.84,
+     "probability": 0.999675840139389
+    },
+    {
+     "word": " tebal",
+     "start": 7.84,
+     "end": 8.26,
+     "probability": 0.9982679188251495
+    },
+    {
+     "word": " dan",
+     "start": 8.26,
+     "end": 8.36,
+     "probability": 0.9998413324356079
+    },
+    {
+     "word": " berat.",
+     "start": 8.36,
+     "end": 8.82,
+     "probability": 0.9999374151229858
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 8.86,
+   "end": 12.18,
+   "text": " Macam dekat sini, kat gambar ni, dia dekat gigi.",
+   "tokens": [
+    50819,
+    5707,
+    335,
+    368,
+    20876,
+    30368,
+    11,
+    16536,
+    38871,
+    289,
+    3867,
+    11,
+    6801,
+    368,
+    20876,
+    8741,
+    72,
+    13,
+    50977
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " Macam",
+     "start": 8.86,
+     "end": 9.24,
+     "probability": 0.9957805573940277
+    },
+    {
+     "word": " dekat",
+     "start": 9.24,
+     "end": 9.44,
+     "probability": 0.9965559542179108
+    },
+    {
+     "word": " sini,",
+     "start": 9.44,
+     "end": 9.64,
+     "probability": 0.9997748732566833
+    },
+    {
+     "word": " kat",
+     "start": 9.86,
+     "end": 10.5,
+     "probability": 0.6060771942138672
+    },
+    {
+     "word": " gambar",
+     "start": 10.5,
+     "end": 10.94,
+     "probability": 0.9992882609367371
+    },
+    {
+     "word": " ni,",
+     "start": 10.94,
+     "end": 11.08,
+     "probability": 0.9879299402236938
+    },
+    {
+     "word": " dia",
+     "start": 11.12,
+     "end": 11.46,
+     "probability": 0.9941695928573608
+    },
+    {
+     "word": " dekat",
+     "start": 11.46,
+     "end": 11.7,
+     "probability": 0.9997180700302124
+    },
+    {
+     "word": " gigi.",
+     "start": 11.7,
+     "end": 12.18,
+     "probability": 0.9998356699943542
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 12.24,
+   "end": 15.0,
+   "text": " So, cuba awak baca contohnya dekat sini.",
+   "tokens": [
+    50998,
+    407,
+    11,
+    10057,
+    64,
+    13726,
+    272,
+    6628,
+    660,
+    1445,
+    7457,
+    368,
+    20876,
+    30368,
+    13,
+    51122
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " So,",
+     "start": 12.24,
+     "end": 12.66,
+     "probability": 0.9977518916130066
+    },
+    {
+     "word": " cuba",
+     "start": 12.78,
+     "end": 13.5,
+     "probability": 0.9934777617454529
+    },
+    {
+     "word": " awak",
+     "start": 13.5,
+     "end": 13.64,
+     "probability": 0.9803125262260437
+    },
+    {
+     "word": " baca",
+     "start": 13.64,
+     "end": 14.16,
+     "probability": 0.9996345043182373
+    },
+    {
+     "word": " contohnya",
+     "start": 14.16,
+     "end": 14.56,
+     "probability": 0.7497898489236832
+    },
+    {
+     "word": " dekat",
+     "start": 14.56,
+     "end": 14.82,
+     "probability": 0.9982515275478363
+    },
+    {
+     "word": " sini.",
+     "start": 14.82,
+     "end": 15.0,
+     "probability": 0.9999161958694458
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 15.46,
+   "end": 18.5,
+   "text": " Okay, zorfun, zohara, zolama.",
+   "tokens": [
+    51162,
+    1033,
+    11,
+    710,
+    284,
+    15930,
+    11,
+    710,
+    1445,
+    2419,
+    11,
+    710,
+    401,
+    2404,
+    13,
+    51297
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 15.46,
+     "end": 15.96,
+     "probability": 0.4772351086139679
+    },
+    {
+     "word": " zorfun,",
+     "start": 16.06,
+     "end": 16.86,
+     "probability": 0.25674601395924884
+    },
+    {
+     "word": " zohara,",
+     "start": 17.02,
+     "end": 17.72,
+     "probability": 0.830786923567454
+    },
+    {
+     "word": " zolama.",
+     "start": 17.88,
+     "end": 18.5,
+     "probability": 0.9521234432856241
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 18.66,
+   "end": 21.76,
+   "text": " Okay, jadi dia ada sebutan tebal tu dekat zor tu kan.",
+   "tokens": [
+    51313,
+    1033,
+    11,
+    19399,
+    6801,
+    11063,
+    369,
+    5955,
+    282,
+    535,
+    2645,
+    2604,
+    368,
+    20876,
+    22304,
+    2604,
+    4608,
+    13,
+    51458
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 18.66,
+     "end": 19.02,
+     "probability": 0.995098888874054
+    },
+    {
+     "word": " jadi",
+     "start": 19.12,
+     "end": 19.32,
+     "probability": 0.9982635378837585
+    },
+    {
+     "word": " dia",
+     "start": 19.32,
+     "end": 19.56,
+     "probability": 0.9984986782073975
+    },
+    {
+     "word": " ada",
+     "start": 19.56,
+     "end": 19.74,
+     "probability": 0.9999333620071411
+    },
+    {
+     "word": " sebutan",
+     "start": 19.74,
+     "end": 20.3,
+     "probability": 0.999365508556366
+    },
+    {
+     "word": " tebal",
+     "start": 20.3,
+     "end": 20.82,
+     "probability": 0.9966349303722382
+    },
+    {
+     "word": " tu",
+     "start": 20.82,
+     "end": 20.88,
+     "probability": 0.9779125452041626
+    },
+    {
+     "word": " dekat",
+     "start": 20.88,
+     "end": 21.18,
+     "probability": 0.9974473416805267
+    },
+    {
+     "word": " zor",
+     "start": 21.18,
+     "end": 21.4,
+     "probability": 0.7292599081993103
+    },
+    {
+     "word": " tu",
+     "start": 21.4,
+     "end": 21.6,
+     "probability": 0.9961138963699341
+    },
+    {
+     "word": " kan.",
+     "start": 21.6,
+     "end": 21.76,
+     "probability": 0.996990442276001
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 21.88,
+   "end": 22.42,
+   "text": " Okay.",
+   "tokens": [
+    51474,
+    1033,
+    13,
+    51496
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16052773419548483,
+   "compression_ratio": 1.6288659793814433,
+   "no_speech_prob": 0.0014808506239205599,
+   "words": [
+    {
+     "word": " Okay.",
+     "start": 21.88,
+     "end": 22.42,
+     "probability": 0.8496153354644775
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

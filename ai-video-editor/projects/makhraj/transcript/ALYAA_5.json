@@ -1,0 +1,484 @@
+{
+ "text": " Okey, jadi saya nak tanya sikit soalan tentang apa yang kita bincangkan hari ni. Antara kedua-dua huruf ni, mana lagi sukar untuk disebut? Huruf dot. Huruf dot. Kenapa? Kerana cara sebutannya yang lebih kuat dan tebal. Okey. Okey, next soalan adalah... Kita pergi.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.38,
+   "text": " Okey, jadi saya nak tanya sikit soalan tentang apa yang kita bincangkan hari ni.",
+   "tokens": [
+    50365,
+    38544,
+    11,
+    19399,
+    9160,
+    20332,
+    256,
+    8791,
+    262,
+    48183,
+    370,
+    14163,
+    43575,
+    15951,
+    5581,
+    8965,
+    272,
+    4647,
+    656,
+    5225,
+    33264,
+    3867,
+    13,
+    50538
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 0.0,
+     "end": 0.12,
+     "probability": 0.589242160320282
+    },
+    {
+     "word": " jadi",
+     "start": 0.16,
+     "end": 0.36,
+     "probability": 0.9855595827102661
+    },
+    {
+     "word": " saya",
+     "start": 0.36,
+     "end": 0.64,
+     "probability": 0.998598039150238
+    },
+    {
+     "word": " nak",
+     "start": 0.64,
+     "end": 0.78,
+     "probability": 0.9995542168617249
+    },
+    {
+     "word": " tanya",
+     "start": 0.78,
+     "end": 1.08,
+     "probability": 0.9994118213653564
+    },
+    {
+     "word": " sikit",
+     "start": 1.08,
+     "end": 1.28,
+     "probability": 0.9978492558002472
+    },
+    {
+     "word": " soalan",
+     "start": 1.28,
+     "end": 1.62,
+     "probability": 0.9961410164833069
+    },
+    {
+     "word": " tentang",
+     "start": 1.62,
+     "end": 1.9,
+     "probability": 0.9805572032928467
+    },
+    {
+     "word": " apa",
+     "start": 1.9,
+     "end": 2.2,
+     "probability": 0.9963416457176208
+    },
+    {
+     "word": " yang",
+     "start": 2.2,
+     "end": 2.34,
+     "probability": 0.9982628226280212
+    },
+    {
+     "word": " kita",
+     "start": 2.34,
+     "end": 2.56,
+     "probability": 0.993844747543335
+    },
+    {
+     "word": " bincangkan",
+     "start": 2.56,
+     "end": 3.0,
+     "probability": 0.9891375750303268
+    },
+    {
+     "word": " hari",
+     "start": 3.0,
+     "end": 3.14,
+     "probability": 0.9996720552444458
+    },
+    {
+     "word": " ni.",
+     "start": 3.14,
+     "end": 3.38,
+     "probability": 0.5841692686080933
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 3.68,
+   "end": 7.96,
+   "text": " Antara kedua-dua huruf ni, mana lagi sukar untuk disebut?",
+   "tokens": [
+    50564,
+    5130,
+    2419,
+    42472,
+    4398,
+    12,
+    769,
+    64,
+    2756,
+    2947,
+    3867,
+    11,
+    21225,
+    17742,
+    459,
+    12303,
+    12711,
+    3814,
+    5955,
+    30,
+    50766
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Antara",
+     "start": 3.68,
+     "end": 4.28,
+     "probability": 0.997563362121582
+    },
+    {
+     "word": " kedua",
+     "start": 4.28,
+     "end": 4.64,
+     "probability": 0.9991385340690613
+    },
+    {
+     "word": "-dua",
+     "start": 4.64,
+     "end": 5.16,
+     "probability": 0.9986156622568766
+    },
+    {
+     "word": " huruf",
+     "start": 5.16,
+     "end": 5.98,
+     "probability": 0.9983466565608978
+    },
+    {
+     "word": " ni,",
+     "start": 5.98,
+     "end": 6.12,
+     "probability": 0.9980548620223999
+    },
+    {
+     "word": " mana",
+     "start": 6.18,
+     "end": 6.7,
+     "probability": 0.9992387294769287
+    },
+    {
+     "word": " lagi",
+     "start": 6.7,
+     "end": 6.94,
+     "probability": 0.9994578957557678
+    },
+    {
+     "word": " sukar",
+     "start": 6.94,
+     "end": 7.34,
+     "probability": 0.9729604423046112
+    },
+    {
+     "word": " untuk",
+     "start": 7.34,
+     "end": 7.5,
+     "probability": 0.9991115927696228
+    },
+    {
+     "word": " disebut?",
+     "start": 7.5,
+     "end": 7.96,
+     "probability": 0.997216671705246
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 8.56,
+   "end": 9.32,
+   "text": " Huruf dot.",
+   "tokens": [
+    50811,
+    8598,
+    2947,
+    5893,
+    13,
+    50840
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Huruf",
+     "start": 8.56,
+     "end": 9.16,
+     "probability": 0.9985606968402863
+    },
+    {
+     "word": " dot.",
+     "start": 9.16,
+     "end": 9.32,
+     "probability": 0.9448938369750977
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 9.54,
+   "end": 10.6,
+   "text": " Huruf dot. Kenapa?",
+   "tokens": [
+    50859,
+    8598,
+    2947,
+    5893,
+    13,
+    8273,
+    7961,
+    30,
+    50897
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Huruf",
+     "start": 9.54,
+     "end": 10.02,
+     "probability": 0.7509273588657379
+    },
+    {
+     "word": " dot.",
+     "start": 10.02,
+     "end": 10.18,
+     "probability": 0.9998264908790588
+    },
+    {
+     "word": " Kenapa?",
+     "start": 10.22,
+     "end": 10.6,
+     "probability": 0.9987230002880096
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 10.7,
+   "end": 14.52,
+   "text": " Kerana cara sebutannya yang lebih kuat dan tebal.",
+   "tokens": [
+    50910,
+    20706,
+    2095,
+    10962,
+    369,
+    5955,
+    24225,
+    5581,
+    20451,
+    17807,
+    267,
+    3277,
+    535,
+    2645,
+    13,
+    51095
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Kerana",
+     "start": 10.7,
+     "end": 11.28,
+     "probability": 0.9972379207611084
+    },
+    {
+     "word": " cara",
+     "start": 11.28,
+     "end": 11.76,
+     "probability": 0.9935117363929749
+    },
+    {
+     "word": " sebutannya",
+     "start": 11.76,
+     "end": 12.5,
+     "probability": 0.9992421666781107
+    },
+    {
+     "word": " yang",
+     "start": 12.5,
+     "end": 12.84,
+     "probability": 0.9995786547660828
+    },
+    {
+     "word": " lebih",
+     "start": 12.84,
+     "end": 13.6,
+     "probability": 0.9999216794967651
+    },
+    {
+     "word": " kuat",
+     "start": 13.6,
+     "end": 13.92,
+     "probability": 0.9991969168186188
+    },
+    {
+     "word": " dan",
+     "start": 13.92,
+     "end": 14.08,
+     "probability": 0.9995150566101074
+    },
+    {
+     "word": " tebal.",
+     "start": 14.08,
+     "end": 14.52,
+     "probability": 0.9442553520202637
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 14.8,
+   "end": 15.4,
+   "text": " Okey.",
+   "tokens": [
+    51125,
+    38544,
+    13,
+    51140
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Okey.",
+     "start": 14.8,
+     "end": 15.4,
+     "probability": 0.9933087825775146
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 17.44,
+   "end": 20.22,
+   "text": " Okey, next soalan adalah...",
+   "tokens": [
+    51240,
+    38544,
+    11,
+    958,
+    370,
+    14163,
+    23555,
+    485,
+    51390
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 17.44,
+     "end": 18.04,
+     "probability": 0.9687259793281555
+    },
+    {
+     "word": " next",
+     "start": 18.16,
+     "end": 18.58,
+     "probability": 0.9938350915908813
+    },
+    {
+     "word": " soalan",
+     "start": 18.58,
+     "end": 19.08,
+     "probability": 0.99397212266922
+    },
+    {
+     "word": " adalah...",
+     "start": 19.08,
+     "end": 20.22,
+     "probability": 0.6323642283678055
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 20.22,
+   "end": 21.58,
+   "text": " Kita pergi.",
+   "tokens": [
+    51390,
+    27329,
+    46857,
+    13,
+    51449
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.24327123541581003,
+   "compression_ratio": 1.5172413793103448,
+   "no_speech_prob": 9.14734773687087e-05,
+   "words": [
+    {
+     "word": " Kita",
+     "start": 20.22,
+     "end": 21.24,
+     "probability": 0.41538047790527344
+    },
+    {
+     "word": " pergi.",
+     "start": 21.24,
+     "end": 21.58,
+     "probability": 0.9798212051391602
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

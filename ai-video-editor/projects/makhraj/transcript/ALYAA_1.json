@@ -1,0 +1,289 @@
+{
+ "text": " Assalamualaikum warahmatullahi wabarakatuh. Hari ini saya bersama dengan Waalaikumsalam warahmatullahi wabarakatuh. Saya Nur Aizofia binti Mahmoud Al-Fatilah daripada Kurs Ijazah Sarjana Muda Pengajar Islam Syariah.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 3.82,
+   "text": " Assalamualaikum warahmatullahi wabarakatuh. Hari ini saya bersama dengan",
+   "tokens": [
+    50365,
+    6281,
+    23819,
+    901,
+    64,
+    35518,
+    1516,
+    545,
+    15677,
+    858,
+    27783,
+    261,
+    455,
+    23346,
+    267,
+    3232,
+    13,
+    47221,
+    7408,
+    9160,
+    32147,
+    2404,
+    13877,
+    50563
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1613506523959608,
+   "compression_ratio": 1.4625850340136055,
+   "no_speech_prob": 0.00350349978543818,
+   "words": [
+    {
+     "word": " Assalamualaikum",
+     "start": 0.0,
+     "end": 1.32,
+     "probability": 0.9933870911598206
+    },
+    {
+     "word": " warahmatullahi",
+     "start": 1.32,
+     "end": 1.84,
+     "probability": 0.9382584810256958
+    },
+    {
+     "word": " wabarakatuh.",
+     "start": 1.84,
+     "end": 2.6,
+     "probability": 0.9994534254074097
+    },
+    {
+     "word": " Hari",
+     "start": 2.64,
+     "end": 2.84,
+     "probability": 0.9934921860694885
+    },
+    {
+     "word": " ini",
+     "start": 2.84,
+     "end": 3.08,
+     "probability": 0.7191643118858337
+    },
+    {
+     "word": " saya",
+     "start": 3.08,
+     "end": 3.2,
+     "probability": 0.9959354400634766
+    },
+    {
+     "word": " bersama",
+     "start": 3.2,
+     "end": 3.54,
+     "probability": 0.9998774826526642
+    },
+    {
+     "word": " dengan",
+     "start": 3.54,
+     "end": 3.82,
+     "probability": 0.9991356730461121
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.640000000000001,
+   "end": 8.94,
+   "text": " Waalaikumsalam warahmatullahi wabarakatuh. Saya Nur Aizofia binti Mahmoud Al-Fatilah",
+   "tokens": [
+    50563,
+    15405,
+    5159,
+    1035,
+    8099,
+    23819,
+    1516,
+    545,
+    15677,
+    858,
+    27783,
+    261,
+    455,
+    23346,
+    267,
+    3232,
+    13,
+    16568,
+    17612,
+    316,
+    590,
+    2670,
+    654,
+    272,
+    686,
+    72,
+    10104,
+    76,
+    1861,
+    967,
+    12,
+    37,
+    267,
+    45014,
+    50815
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1613506523959608,
+   "compression_ratio": 1.4625850340136055,
+   "no_speech_prob": 0.00350349978543818,
+   "words": [
+    {
+     "word": " Waalaikumsalam",
+     "start": 4.640000000000001,
+     "end": 5.32,
+     "probability": 0.84812433719635
+    },
+    {
+     "word": " warahmatullahi",
+     "start": 5.32,
+     "end": 5.88,
+     "probability": 0.9983559846878052
+    },
+    {
+     "word": " wabarakatuh.",
+     "start": 5.88,
+     "end": 6.46,
+     "probability": 0.9998751997947692
+    },
+    {
+     "word": " Saya",
+     "start": 6.56,
+     "end": 7.24,
+     "probability": 0.9969050288200378
+    },
+    {
+     "word": " Nur",
+     "start": 7.24,
+     "end": 7.5,
+     "probability": 0.9928110241889954
+    },
+    {
+     "word": " Aizofia",
+     "start": 7.5,
+     "end": 7.96,
+     "probability": 0.6303467378020287
+    },
+    {
+     "word": " binti",
+     "start": 7.96,
+     "end": 8.22,
+     "probability": 0.97284996509552
+    },
+    {
+     "word": " Mahmoud",
+     "start": 8.22,
+     "end": 8.52,
+     "probability": 0.6394381622473398
+    },
+    {
+     "word": " Al",
+     "start": 8.52,
+     "end": 8.6,
+     "probability": 0.8662489652633667
+    },
+    {
+     "word": "-Fatilah",
+     "start": 8.6,
+     "end": 8.94,
+     "probability": 0.8186548799276352
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 8.94,
+   "end": 12.6,
+   "text": " daripada Kurs Ijazah Sarjana Muda Pengajar Islam Syariah.",
+   "tokens": [
+    50815,
+    4072,
+    647,
+    1538,
+    591,
+    2156,
+    286,
+    34820,
+    545,
+    6894,
+    73,
+    2095,
+    376,
+    11152,
+    25783,
+    1805,
+    289,
+    8571,
+    3902,
+    3504,
+    545,
+    13,
+    51000
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1613506523959608,
+   "compression_ratio": 1.4625850340136055,
+   "no_speech_prob": 0.00350349978543818,
+   "words": [
+    {
+     "word": " daripada",
+     "start": 8.94,
+     "end": 9.72,
+     "probability": 0.9154438972473145
+    },
+    {
+     "word": " Kurs",
+     "start": 9.72,
+     "end": 10.0,
+     "probability": 0.7512445747852325
+    },
+    {
+     "word": " Ijazah",
+     "start": 10.0,
+     "end": 10.48,
+     "probability": 0.9092398881912231
+    },
+    {
+     "word": " Sarjana",
+     "start": 10.48,
+     "end": 10.82,
+     "probability": 0.9782687226931254
+    },
+    {
+     "word": " Muda",
+     "start": 10.82,
+     "end": 11.16,
+     "probability": 0.9863080978393555
+    },
+    {
+     "word": " Pengajar",
+     "start": 11.16,
+     "end": 11.62,
+     "probability": 0.9677992860476176
+    },
+    {
+     "word": " Islam",
+     "start": 11.62,
+     "end": 11.8,
+     "probability": 0.9994638562202454
+    },
+    {
+     "word": " Syariah.",
+     "start": 11.8,
+     "end": 12.6,
+     "probability": 0.9901471336682638
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

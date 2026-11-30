@@ -1,0 +1,761 @@
+{
+ "text": " Okey, baik. Terima kasih di atas kerjasama dan jawapan yang telah diberikan. Melalui sesi temubuai ini, kita dapat memahami bahawa setiap huruf hijaiyah ini mempunyai makhraj dan cara sebutan yang tersendiri. Jadi, walaupun huruf ha dan hamzah ini keluar tempat yang sama, tapi kedua-duanya mempunyai perbezaan dari segi penghasilan dunia. Jadi diharapkan perkongsian pada hari ini dapat meningkatkan kefahaman saudari pasal ilmu makhrajik huruf Dan kepentingannya dalam memastikan sebutan huruf ini yang tepat Terima kasih",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 5.58,
+   "text": " Okey, baik. Terima kasih di atas kerjasama dan jawapan yang telah diberikan.",
+   "tokens": [
+    50365,
+    38544,
+    11,
+    34867,
+    13,
+    6564,
+    4775,
+    35894,
+    1026,
+    412,
+    296,
+    19377,
+    19221,
+    2404,
+    3277,
+    18162,
+    3140,
+    5581,
+    15284,
+    545,
+    1026,
+    607,
+    16048,
+    13,
+    50655
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.19717830564917588,
+   "compression_ratio": 1.599056603773585,
+   "no_speech_prob": 0.003824615152552724,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 0.0,
+     "end": 0.3,
+     "probability": 0.32368800044059753
+    },
+    {
+     "word": " baik.",
+     "start": 0.3,
+     "end": 0.88,
+     "probability": 0.9863991737365723
+    },
+    {
+     "word": " Terima",
+     "start": 1.04,
+     "end": 1.38,
+     "probability": 0.9995458424091339
+    },
+    {
+     "word": " kasih",
+     "start": 1.38,
+     "end": 1.8,
+     "probability": 0.9995595812797546
+    },
+    {
+     "word": " di",
+     "start": 1.8,
+     "end": 2.82,
+     "probability": 0.48212531208992004
+    },
+    {
+     "word": " atas",
+     "start": 2.82,
+     "end": 3.16,
+     "probability": 0.9822138845920563
+    },
+    {
+     "word": " kerjasama",
+     "start": 3.16,
+     "end": 3.94,
+     "probability": 0.992839515209198
+    },
+    {
+     "word": " dan",
+     "start": 3.94,
+     "end": 4.34,
+     "probability": 0.9965348243713379
+    },
+    {
+     "word": " jawapan",
+     "start": 4.34,
+     "end": 4.78,
+     "probability": 0.9964777529239655
+    },
+    {
+     "word": " yang",
+     "start": 4.78,
+     "end": 4.96,
+     "probability": 0.9975554347038269
+    },
+    {
+     "word": " telah",
+     "start": 4.96,
+     "end": 5.22,
+     "probability": 0.9997071027755737
+    },
+    {
+     "word": " diberikan.",
+     "start": 5.22,
+     "end": 5.58,
+     "probability": 0.976986805597941
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 6.06,
+   "end": 12.18,
+   "text": " Melalui sesi temubuai ini, kita dapat memahami bahawa setiap huruf hijaiyah ini",
+   "tokens": [
+    50683,
+    7375,
+    304,
+    3077,
+    13315,
+    1383,
+    836,
+    84,
+    1301,
+    7408,
+    11,
+    8965,
+    35161,
+    1334,
+    545,
+    4526,
+    12913,
+    10449,
+    992,
+    72,
+    569,
+    2756,
+    2947,
+    10625,
+    1301,
+    42534,
+    7408,
+    50980
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.19717830564917588,
+   "compression_ratio": 1.599056603773585,
+   "no_speech_prob": 0.003824615152552724,
+   "words": [
+    {
+     "word": " Melalui",
+     "start": 6.06,
+     "end": 6.9,
+     "probability": 0.9751518766085306
+    },
+    {
+     "word": " sesi",
+     "start": 6.9,
+     "end": 7.1,
+     "probability": 0.8787418007850647
+    },
+    {
+     "word": " temubuai",
+     "start": 7.1,
+     "end": 7.72,
+     "probability": 0.41318704187870026
+    },
+    {
+     "word": " ini,",
+     "start": 7.72,
+     "end": 7.92,
+     "probability": 0.6222403049468994
+    },
+    {
+     "word": " kita",
+     "start": 8.04,
+     "end": 8.76,
+     "probability": 0.9972550272941589
+    },
+    {
+     "word": " dapat",
+     "start": 8.76,
+     "end": 9.46,
+     "probability": 0.9997140765190125
+    },
+    {
+     "word": " memahami",
+     "start": 9.46,
+     "end": 10.14,
+     "probability": 0.9997310439745585
+    },
+    {
+     "word": " bahawa",
+     "start": 10.14,
+     "end": 10.72,
+     "probability": 0.9991950392723083
+    },
+    {
+     "word": " setiap",
+     "start": 10.72,
+     "end": 11.26,
+     "probability": 0.9992190400759379
+    },
+    {
+     "word": " huruf",
+     "start": 11.26,
+     "end": 11.52,
+     "probability": 0.9847545027732849
+    },
+    {
+     "word": " hijaiyah",
+     "start": 11.52,
+     "end": 12.04,
+     "probability": 0.2610601770381133
+    },
+    {
+     "word": " ini",
+     "start": 12.04,
+     "end": 12.18,
+     "probability": 0.9719414710998535
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 12.18,
+   "end": 16.14,
+   "text": " mempunyai makhraj dan cara sebutan yang tersendiri.",
+   "tokens": [
+    50980,
+    1334,
+    79,
+    409,
+    88,
+    1301,
+    963,
+    71,
+    48690,
+    3277,
+    10962,
+    369,
+    5955,
+    282,
+    5581,
+    256,
+    433,
+    521,
+    12988,
+    13,
+    51185
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.19717830564917588,
+   "compression_ratio": 1.599056603773585,
+   "no_speech_prob": 0.003824615152552724,
+   "words": [
+    {
+     "word": " mempunyai",
+     "start": 12.18,
+     "end": 12.98,
+     "probability": 0.9980545759201049
+    },
+    {
+     "word": " makhraj",
+     "start": 12.98,
+     "end": 13.52,
+     "probability": 0.834509531656901
+    },
+    {
+     "word": " dan",
+     "start": 13.52,
+     "end": 13.96,
+     "probability": 0.9994274377822876
+    },
+    {
+     "word": " cara",
+     "start": 13.96,
+     "end": 14.38,
+     "probability": 0.9993607401847839
+    },
+    {
+     "word": " sebutan",
+     "start": 14.38,
+     "end": 15.26,
+     "probability": 0.995588481426239
+    },
+    {
+     "word": " yang",
+     "start": 15.26,
+     "end": 15.44,
+     "probability": 0.99941086769104
+    },
+    {
+     "word": " tersendiri.",
+     "start": 15.44,
+     "end": 16.14,
+     "probability": 0.997807502746582
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 16.82,
+   "end": 21.96,
+   "text": " Jadi, walaupun huruf ha dan hamzah ini keluar tempat yang sama,",
+   "tokens": [
+    51226,
+    21662,
+    11,
+    261,
+    5159,
+    34572,
+    2756,
+    2947,
+    324,
+    3277,
+    7852,
+    89,
+    545,
+    7408,
+    43365,
+    1383,
+    11584,
+    5581,
+    17768,
+    11,
+    51470
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.19717830564917588,
+   "compression_ratio": 1.599056603773585,
+   "no_speech_prob": 0.003824615152552724,
+   "words": [
+    {
+     "word": " Jadi,",
+     "start": 16.82,
+     "end": 17.66,
+     "probability": 0.9972257018089294
+    },
+    {
+     "word": " walaupun",
+     "start": 17.8,
+     "end": 18.4,
+     "probability": 0.9997907280921936
+    },
+    {
+     "word": " huruf",
+     "start": 18.4,
+     "end": 18.86,
+     "probability": 0.998693972826004
+    },
+    {
+     "word": " ha",
+     "start": 18.86,
+     "end": 19.04,
+     "probability": 0.07498795539140701
+    },
+    {
+     "word": " dan",
+     "start": 19.04,
+     "end": 19.28,
+     "probability": 0.9681442975997925
+    },
+    {
+     "word": " hamzah",
+     "start": 19.28,
+     "end": 20.3,
+     "probability": 0.9286954204241434
+    },
+    {
+     "word": " ini",
+     "start": 20.3,
+     "end": 20.46,
+     "probability": 0.9776538014411926
+    },
+    {
+     "word": " keluar",
+     "start": 20.46,
+     "end": 20.84,
+     "probability": 0.9965552091598511
+    },
+    {
+     "word": " tempat",
+     "start": 20.84,
+     "end": 21.5,
+     "probability": 0.9910859763622284
+    },
+    {
+     "word": " yang",
+     "start": 21.5,
+     "end": 21.62,
+     "probability": 0.9998458623886108
+    },
+    {
+     "word": " sama,",
+     "start": 21.62,
+     "end": 21.96,
+     "probability": 0.9998525381088257
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 22.88,
+   "end": 26.88,
+   "text": " tapi kedua-duanya mempunyai perbezaan dari segi penghasilan dunia.",
+   "tokens": [
+    51509,
+    23901,
+    42472,
+    4398,
+    12,
+    769,
+    8791,
+    1334,
+    79,
+    409,
+    88,
+    1301,
+    680,
+    650,
+    2394,
+    282,
+    15597,
+    3896,
+    72,
+    17289,
+    12438,
+    21752,
+    10234,
+    654,
+    13,
+    51716
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.19717830564917588,
+   "compression_ratio": 1.599056603773585,
+   "no_speech_prob": 0.003824615152552724,
+   "words": [
+    {
+     "word": " tapi",
+     "start": 22.68,
+     "end": 23.1,
+     "probability": 0.9044563174247742
+    },
+    {
+     "word": " kedua",
+     "start": 23.1,
+     "end": 23.62,
+     "probability": 0.9688728153705597
+    },
+    {
+     "word": "-duanya",
+     "start": 23.62,
+     "end": 23.94,
+     "probability": 0.9961473941802979
+    },
+    {
+     "word": " mempunyai",
+     "start": 23.94,
+     "end": 24.5,
+     "probability": 0.9998639225959778
+    },
+    {
+     "word": " perbezaan",
+     "start": 24.5,
+     "end": 25.4,
+     "probability": 0.9998230040073395
+    },
+    {
+     "word": " dari",
+     "start": 25.4,
+     "end": 25.6,
+     "probability": 0.9953708052635193
+    },
+    {
+     "word": " segi",
+     "start": 25.6,
+     "end": 26.08,
+     "probability": 0.9982129037380219
+    },
+    {
+     "word": " penghasilan",
+     "start": 26.08,
+     "end": 26.5,
+     "probability": 0.9917334119478861
+    },
+    {
+     "word": " dunia.",
+     "start": 26.5,
+     "end": 26.88,
+     "probability": 0.6999958455562592
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2688,
+   "start": 26.88,
+   "end": 38.02,
+   "text": " Jadi diharapkan perkongsian pada hari ini dapat meningkatkan kefahaman saudari pasal ilmu makhrajik huruf",
+   "tokens": [
+    50365,
+    21662,
+    1026,
+    5854,
+    569,
+    5225,
+    38839,
+    42478,
+    952,
+    26069,
+    33264,
+    7408,
+    35161,
+    46890,
+    20876,
+    5225,
+    803,
+    69,
+    545,
+    6147,
+    47863,
+    3504,
+    1736,
+    304,
+    1930,
+    20140,
+    963,
+    71,
+    48690,
+    1035,
+    2756,
+    2947,
+    50925
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.20561698331671246,
+   "compression_ratio": 1.4186046511627908,
+   "no_speech_prob": 0.0003891586675308645,
+   "words": [
+    {
+     "word": " Jadi",
+     "start": 26.88,
+     "end": 28.24,
+     "probability": 0.607455849647522
+    },
+    {
+     "word": " diharapkan",
+     "start": 28.24,
+     "end": 29.8,
+     "probability": 0.890254482626915
+    },
+    {
+     "word": " perkongsian",
+     "start": 29.8,
+     "end": 30.94,
+     "probability": 0.9540741840998331
+    },
+    {
+     "word": " pada",
+     "start": 30.94,
+     "end": 31.16,
+     "probability": 0.9870284795761108
+    },
+    {
+     "word": " hari",
+     "start": 31.16,
+     "end": 31.5,
+     "probability": 0.9995168447494507
+    },
+    {
+     "word": " ini",
+     "start": 31.5,
+     "end": 31.84,
+     "probability": 0.9925714135169983
+    },
+    {
+     "word": " dapat",
+     "start": 31.84,
+     "end": 32.22,
+     "probability": 0.518927276134491
+    },
+    {
+     "word": " meningkatkan",
+     "start": 32.22,
+     "end": 33.38,
+     "probability": 0.9974541266759237
+    },
+    {
+     "word": " kefahaman",
+     "start": 33.38,
+     "end": 34.04,
+     "probability": 0.9759611487388611
+    },
+    {
+     "word": " saudari",
+     "start": 34.04,
+     "end": 35.5,
+     "probability": 0.9775347709655762
+    },
+    {
+     "word": " pasal",
+     "start": 35.5,
+     "end": 36.6,
+     "probability": 0.9311835467815399
+    },
+    {
+     "word": " ilmu",
+     "start": 36.6,
+     "end": 37.06,
+     "probability": 0.9948780536651611
+    },
+    {
+     "word": " makhrajik",
+     "start": 37.06,
+     "end": 37.6,
+     "probability": 0.4240492805838585
+    },
+    {
+     "word": " huruf",
+     "start": 37.6,
+     "end": 38.02,
+     "probability": 0.9781685173511505
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 2688,
+   "start": 38.02,
+   "end": 43.84,
+   "text": " Dan kepentingannya dalam memastikan sebutan huruf ini yang tepat",
+   "tokens": [
+    50925,
+    3394,
+    803,
+    22786,
+    278,
+    24225,
+    23063,
+    1334,
+    525,
+    16048,
+    369,
+    5955,
+    282,
+    2756,
+    2947,
+    7408,
+    5581,
+    535,
+    11584,
+    51227
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.20561698331671246,
+   "compression_ratio": 1.4186046511627908,
+   "no_speech_prob": 0.0003891586675308645,
+   "words": [
+    {
+     "word": " Dan",
+     "start": 38.02,
+     "end": 38.66,
+     "probability": 0.3086569309234619
+    },
+    {
+     "word": " kepentingannya",
+     "start": 38.66,
+     "end": 39.92,
+     "probability": 0.9995800405740738
+    },
+    {
+     "word": " dalam",
+     "start": 39.92,
+     "end": 40.98,
+     "probability": 0.980575442314148
+    },
+    {
+     "word": " memastikan",
+     "start": 40.98,
+     "end": 41.6,
+     "probability": 0.9998420079549154
+    },
+    {
+     "word": " sebutan",
+     "start": 41.6,
+     "end": 42.08,
+     "probability": 0.9966546694437662
+    },
+    {
+     "word": " huruf",
+     "start": 42.08,
+     "end": 42.42,
+     "probability": 0.99953693151474
+    },
+    {
+     "word": " ini",
+     "start": 42.42,
+     "end": 42.54,
+     "probability": 0.6714653372764587
+    },
+    {
+     "word": " yang",
+     "start": 42.54,
+     "end": 43.24,
+     "probability": 0.9992897510528564
+    },
+    {
+     "word": " tepat",
+     "start": 43.24,
+     "end": 43.84,
+     "probability": 0.99836865067482
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 2688,
+   "start": 43.84,
+   "end": 45.66,
+   "text": " Terima kasih",
+   "tokens": [
+    51227,
+    6564,
+    4775,
+    35894,
+    51308
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.20561698331671246,
+   "compression_ratio": 1.4186046511627908,
+   "no_speech_prob": 0.0003891586675308645,
+   "words": [
+    {
+     "word": " Terima",
+     "start": 43.84,
+     "end": 45.54,
+     "probability": 0.9099048674106598
+    },
+    {
+     "word": " kasih",
+     "start": 45.54,
+     "end": 45.66,
+     "probability": 0.9986434578895569
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

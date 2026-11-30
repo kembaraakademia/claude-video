@@ -1,0 +1,589 @@
+{
+ "text": " Okay, baik. Untuk soalan yang terakhir adalah awak cuba sebutkan salah satu contoh daripada dot dengan zot. Okay, dot, dorobah, zot, zolamah. Okay, daripada sebutan tu awak ada rasa tak apa-apa perbezaan daripada lidah? Ya. Okay, kalau untuk yang zot kita akan rasa macam sebutan tu agak tebal. Tapi kalau nak dibandingkan dengan dot, dia lagi tebal daripada zot ni.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 7.34,
+   "text": " Okay, baik. Untuk soalan yang terakhir adalah awak cuba sebutkan salah satu contoh daripada dot dengan zot.",
+   "tokens": [
+    50365,
+    1033,
+    11,
+    34867,
+    13,
+    8256,
+    2034,
+    370,
+    14163,
+    5581,
+    1796,
+    14532,
+    347,
+    23555,
+    13726,
+    10057,
+    64,
+    369,
+    5955,
+    5225,
+    41688,
+    27679,
+    660,
+    1445,
+    4072,
+    647,
+    1538,
+    5893,
+    13877,
+    710,
+    310,
+    13,
+    50736
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 0.0,
+     "end": 0.4,
+     "probability": 0.26363059878349304
+    },
+    {
+     "word": " baik.",
+     "start": 0.46,
+     "end": 0.64,
+     "probability": 0.9963380098342896
+    },
+    {
+     "word": " Untuk",
+     "start": 0.76,
+     "end": 1.0,
+     "probability": 0.9967979490756989
+    },
+    {
+     "word": " soalan",
+     "start": 1.0,
+     "end": 1.28,
+     "probability": 0.9988821744918823
+    },
+    {
+     "word": " yang",
+     "start": 1.28,
+     "end": 1.46,
+     "probability": 0.9987851977348328
+    },
+    {
+     "word": " terakhir",
+     "start": 1.46,
+     "end": 1.88,
+     "probability": 0.9888925949732462
+    },
+    {
+     "word": " adalah",
+     "start": 1.88,
+     "end": 2.14,
+     "probability": 0.9598638415336609
+    },
+    {
+     "word": " awak",
+     "start": 2.14,
+     "end": 3.12,
+     "probability": 0.7202389240264893
+    },
+    {
+     "word": " cuba",
+     "start": 3.12,
+     "end": 3.52,
+     "probability": 0.9999505281448364
+    },
+    {
+     "word": " sebutkan",
+     "start": 3.52,
+     "end": 4.16,
+     "probability": 0.9996892611185709
+    },
+    {
+     "word": " salah",
+     "start": 4.16,
+     "end": 5.7,
+     "probability": 0.9886942505836487
+    },
+    {
+     "word": " satu",
+     "start": 5.7,
+     "end": 5.94,
+     "probability": 0.9998767375946045
+    },
+    {
+     "word": " contoh",
+     "start": 5.94,
+     "end": 6.28,
+     "probability": 0.9996669292449951
+    },
+    {
+     "word": " daripada",
+     "start": 6.28,
+     "end": 6.56,
+     "probability": 0.8900548815727234
+    },
+    {
+     "word": " dot",
+     "start": 6.56,
+     "end": 6.74,
+     "probability": 0.6954954266548157
+    },
+    {
+     "word": " dengan",
+     "start": 6.74,
+     "end": 7.06,
+     "probability": 0.9920130372047424
+    },
+    {
+     "word": " zot.",
+     "start": 7.06,
+     "end": 7.34,
+     "probability": 0.7411642670631409
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 8.320000000000002,
+   "end": 11.4,
+   "text": " Okay, dot, dorobah, zot, zolamah.",
+   "tokens": [
+    50795,
+    1033,
+    11,
+    5893,
+    11,
+    26313,
+    996,
+    545,
+    11,
+    710,
+    310,
+    11,
+    710,
+    401,
+    335,
+    545,
+    13,
+    50942
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 8.320000000000002,
+     "end": 8.84,
+     "probability": 0.9845921397209167
+    },
+    {
+     "word": " dot,",
+     "start": 8.9,
+     "end": 9.22,
+     "probability": 0.9881985783576965
+    },
+    {
+     "word": " dorobah,",
+     "start": 9.3,
+     "end": 10.0,
+     "probability": 0.6743285854657491
+    },
+    {
+     "word": " zot,",
+     "start": 10.06,
+     "end": 10.76,
+     "probability": 0.9867795407772064
+    },
+    {
+     "word": " zolamah.",
+     "start": 10.76,
+     "end": 11.4,
+     "probability": 0.7936295866966248
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 11.52,
+   "end": 15.06,
+   "text": " Okay, daripada sebutan tu awak ada rasa tak apa-apa perbezaan daripada lidah?",
+   "tokens": [
+    50956,
+    1033,
+    11,
+    4072,
+    647,
+    1538,
+    369,
+    5955,
+    282,
+    2604,
+    13726,
+    11063,
+    41493,
+    991,
+    15951,
+    12,
+    7961,
+    680,
+    650,
+    2394,
+    282,
+    4072,
+    647,
+    1538,
+    10252,
+    545,
+    30,
+    51121
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 11.52,
+     "end": 11.86,
+     "probability": 0.6702591180801392
+    },
+    {
+     "word": " daripada",
+     "start": 11.86,
+     "end": 12.14,
+     "probability": 0.9996245304743449
+    },
+    {
+     "word": " sebutan",
+     "start": 12.14,
+     "end": 12.68,
+     "probability": 0.9994004170099894
+    },
+    {
+     "word": " tu",
+     "start": 12.68,
+     "end": 12.82,
+     "probability": 0.7866371273994446
+    },
+    {
+     "word": " awak",
+     "start": 12.82,
+     "end": 13.0,
+     "probability": 0.9467880129814148
+    },
+    {
+     "word": " ada",
+     "start": 13.0,
+     "end": 13.18,
+     "probability": 0.6727859377861023
+    },
+    {
+     "word": " rasa",
+     "start": 13.18,
+     "end": 13.4,
+     "probability": 0.9997642636299133
+    },
+    {
+     "word": " tak",
+     "start": 13.4,
+     "end": 13.6,
+     "probability": 0.999306321144104
+    },
+    {
+     "word": " apa",
+     "start": 13.6,
+     "end": 13.82,
+     "probability": 0.924408495426178
+    },
+    {
+     "word": "-apa",
+     "start": 13.82,
+     "end": 13.98,
+     "probability": 0.9944970905780792
+    },
+    {
+     "word": " perbezaan",
+     "start": 13.98,
+     "end": 14.5,
+     "probability": 0.8887487798929214
+    },
+    {
+     "word": " daripada",
+     "start": 14.5,
+     "end": 14.72,
+     "probability": 0.9891483982404073
+    },
+    {
+     "word": " lidah?",
+     "start": 14.72,
+     "end": 15.06,
+     "probability": 0.9978728592395782
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 15.24,
+   "end": 15.76,
+   "text": " Ya.",
+   "tokens": [
+    51141,
+    6080,
+    13,
+    51157
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Ya.",
+     "start": 15.24,
+     "end": 15.76,
+     "probability": 0.21641980111598969
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 15.98,
+   "end": 20.34,
+   "text": " Okay, kalau untuk yang zot kita akan rasa macam sebutan tu agak tebal.",
+   "tokens": [
+    51174,
+    1033,
+    11,
+    20218,
+    12711,
+    5581,
+    710,
+    310,
+    8965,
+    16281,
+    41493,
+    44921,
+    369,
+    5955,
+    282,
+    2604,
+    623,
+    514,
+    535,
+    2645,
+    13,
+    51388
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Okay,",
+     "start": 15.98,
+     "end": 16.5,
+     "probability": 0.9903032183647156
+    },
+    {
+     "word": " kalau",
+     "start": 16.64,
+     "end": 16.88,
+     "probability": 0.9996588230133057
+    },
+    {
+     "word": " untuk",
+     "start": 16.88,
+     "end": 17.18,
+     "probability": 0.9999102354049683
+    },
+    {
+     "word": " yang",
+     "start": 17.18,
+     "end": 17.44,
+     "probability": 0.9997655749320984
+    },
+    {
+     "word": " zot",
+     "start": 17.44,
+     "end": 17.84,
+     "probability": 0.9993343353271484
+    },
+    {
+     "word": " kita",
+     "start": 17.84,
+     "end": 18.0,
+     "probability": 0.7054694890975952
+    },
+    {
+     "word": " akan",
+     "start": 18.0,
+     "end": 18.22,
+     "probability": 0.9511004686355591
+    },
+    {
+     "word": " rasa",
+     "start": 18.22,
+     "end": 18.54,
+     "probability": 0.9997172951698303
+    },
+    {
+     "word": " macam",
+     "start": 18.54,
+     "end": 18.74,
+     "probability": 0.9814638495445251
+    },
+    {
+     "word": " sebutan",
+     "start": 18.74,
+     "end": 19.62,
+     "probability": 0.9998634060223898
+    },
+    {
+     "word": " tu",
+     "start": 19.62,
+     "end": 19.74,
+     "probability": 0.9991992115974426
+    },
+    {
+     "word": " agak",
+     "start": 19.74,
+     "end": 20.06,
+     "probability": 0.9999333620071411
+    },
+    {
+     "word": " tebal.",
+     "start": 20.06,
+     "end": 20.34,
+     "probability": 0.9990701377391815
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 20.48,
+   "end": 23.88,
+   "text": " Tapi kalau nak dibandingkan dengan dot, dia lagi tebal daripada zot ni.",
+   "tokens": [
+    51409,
+    25386,
+    20218,
+    20332,
+    23064,
+    42389,
+    5225,
+    13877,
+    5893,
+    11,
+    6801,
+    17742,
+    535,
+    2645,
+    4072,
+    647,
+    1538,
+    710,
+    310,
+    3867,
+    13,
+    51565
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.1556110978126526,
+   "compression_ratio": 1.7511961722488039,
+   "no_speech_prob": 0.0006853796076029539,
+   "words": [
+    {
+     "word": " Tapi",
+     "start": 20.48,
+     "end": 20.98,
+     "probability": 0.9991257786750793
+    },
+    {
+     "word": " kalau",
+     "start": 20.98,
+     "end": 21.16,
+     "probability": 0.9952433705329895
+    },
+    {
+     "word": " nak",
+     "start": 21.16,
+     "end": 21.28,
+     "probability": 0.9991475343704224
+    },
+    {
+     "word": " dibandingkan",
+     "start": 21.28,
+     "end": 21.78,
+     "probability": 0.9996490081151327
+    },
+    {
+     "word": " dengan",
+     "start": 21.78,
+     "end": 22.04,
+     "probability": 0.9997090697288513
+    },
+    {
+     "word": " dot,",
+     "start": 22.04,
+     "end": 22.3,
+     "probability": 0.8320494890213013
+    },
+    {
+     "word": " dia",
+     "start": 22.42,
+     "end": 22.6,
+     "probability": 0.9992146492004395
+    },
+    {
+     "word": " lagi",
+     "start": 22.6,
+     "end": 22.84,
+     "probability": 0.9966580867767334
+    },
+    {
+     "word": " tebal",
+     "start": 22.84,
+     "end": 23.22,
+     "probability": 0.999692440032959
+    },
+    {
+     "word": " daripada",
+     "start": 23.22,
+     "end": 23.5,
+     "probability": 0.9999490976333618
+    },
+    {
+     "word": " zot",
+     "start": 23.5,
+     "end": 23.82,
+     "probability": 0.999128520488739
+    },
+    {
+     "word": " ni.",
+     "start": 23.82,
+     "end": 23.88,
+     "probability": 0.9977102279663086
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

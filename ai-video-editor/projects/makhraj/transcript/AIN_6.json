@@ -1,0 +1,607 @@
+{
+ "text": " Okey, sekali saya nak awak try baca dua contoh perkataan ni dan bezakan bunyi ha dengan huruf hamzah. Kita baca huruf ha dulu. Maharoh amruh. Nampak kan? Maharoh amruh. Jadi kalau maharoh ni dia guna secara lembut kan? Kita sebut ni secara lembut. Kalau Amru ni dia hentian yang jelas Amru Faham? Faham Okey tetap",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 11.46,
+   "text": " Okey, sekali saya nak awak try baca dua contoh perkataan ni dan bezakan bunyi ha dengan huruf hamzah.",
+   "tokens": [
+    50365,
+    38544,
+    11,
+    45016,
+    9160,
+    20332,
+    13726,
+    853,
+    272,
+    6628,
+    40173,
+    660,
+    1445,
+    38839,
+    3274,
+    282,
+    3867,
+    3277,
+    10782,
+    14910,
+    6702,
+    8461,
+    324,
+    13877,
+    2756,
+    2947,
+    7852,
+    89,
+    545,
+    13,
+    50945
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2783996370103624,
+   "compression_ratio": 1.5732484076433122,
+   "no_speech_prob": 0.00035131978802382946,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 0.0,
+     "end": 0.2,
+     "probability": 0.5361155867576599
+    },
+    {
+     "word": " sekali",
+     "start": 0.28,
+     "end": 1.6,
+     "probability": 0.9125763177871704
+    },
+    {
+     "word": " saya",
+     "start": 1.6,
+     "end": 2.2,
+     "probability": 0.9223572611808777
+    },
+    {
+     "word": " nak",
+     "start": 2.2,
+     "end": 2.66,
+     "probability": 0.9990549683570862
+    },
+    {
+     "word": " awak",
+     "start": 2.66,
+     "end": 3.72,
+     "probability": 0.9956874251365662
+    },
+    {
+     "word": " try",
+     "start": 3.72,
+     "end": 4.02,
+     "probability": 0.5108683705329895
+    },
+    {
+     "word": " baca",
+     "start": 4.02,
+     "end": 5.3,
+     "probability": 0.9889026880264282
+    },
+    {
+     "word": " dua",
+     "start": 5.3,
+     "end": 6.12,
+     "probability": 0.9170433282852173
+    },
+    {
+     "word": " contoh",
+     "start": 6.12,
+     "end": 6.7,
+     "probability": 0.9998412430286407
+    },
+    {
+     "word": " perkataan",
+     "start": 6.7,
+     "end": 7.16,
+     "probability": 0.9989913702011108
+    },
+    {
+     "word": " ni",
+     "start": 7.16,
+     "end": 7.4,
+     "probability": 0.7003660798072815
+    },
+    {
+     "word": " dan",
+     "start": 7.4,
+     "end": 8.12,
+     "probability": 0.5745081901550293
+    },
+    {
+     "word": " bezakan",
+     "start": 8.12,
+     "end": 8.96,
+     "probability": 0.9975713491439819
+    },
+    {
+     "word": " bunyi",
+     "start": 8.96,
+     "end": 9.66,
+     "probability": 0.9903810918331146
+    },
+    {
+     "word": " ha",
+     "start": 9.66,
+     "end": 10.04,
+     "probability": 0.25447505712509155
+    },
+    {
+     "word": " dengan",
+     "start": 10.04,
+     "end": 10.36,
+     "probability": 0.9825847744941711
+    },
+    {
+     "word": " huruf",
+     "start": 10.36,
+     "end": 10.98,
+     "probability": 0.9993055760860443
+    },
+    {
+     "word": " hamzah.",
+     "start": 10.98,
+     "end": 11.46,
+     "probability": 0.8099012672901154
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 12.14,
+   "end": 14.04,
+   "text": " Kita baca huruf ha dulu.",
+   "tokens": [
+    50990,
+    27329,
+    272,
+    6628,
+    2756,
+    2947,
+    324,
+    31643,
+    13,
+    51075
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2783996370103624,
+   "compression_ratio": 1.5732484076433122,
+   "no_speech_prob": 0.00035131978802382946,
+   "words": [
+    {
+     "word": " Kita",
+     "start": 12.14,
+     "end": 13.04,
+     "probability": 0.2947911322116852
+    },
+    {
+     "word": " baca",
+     "start": 13.04,
+     "end": 13.44,
+     "probability": 0.995165079832077
+    },
+    {
+     "word": " huruf",
+     "start": 13.44,
+     "end": 13.66,
+     "probability": 0.9995391964912415
+    },
+    {
+     "word": " ha",
+     "start": 13.66,
+     "end": 13.84,
+     "probability": 0.7584537863731384
+    },
+    {
+     "word": " dulu.",
+     "start": 13.84,
+     "end": 14.04,
+     "probability": 0.9630067348480225
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 15.819999999999997,
+   "end": 17.62,
+   "text": " Maharoh amruh.",
+   "tokens": [
+    51133,
+    48498,
+    1445,
+    669,
+    894,
+    71,
+    13,
+    51250
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2783996370103624,
+   "compression_ratio": 1.5732484076433122,
+   "no_speech_prob": 0.00035131978802382946,
+   "words": [
+    {
+     "word": " Maharoh",
+     "start": 15.819999999999997,
+     "end": 16.72,
+     "probability": 0.35360829532146454
+    },
+    {
+     "word": " amruh.",
+     "start": 16.72,
+     "end": 17.62,
+     "probability": 0.6772058109442393
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 17.62,
+   "end": 20.6,
+   "text": " Nampak kan? Maharoh amruh.",
+   "tokens": [
+    51251,
+    426,
+    1215,
+    514,
+    4608,
+    30,
+    48498,
+    1445,
+    669,
+    894,
+    71,
+    13,
+    51403
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2783996370103624,
+   "compression_ratio": 1.5732484076433122,
+   "no_speech_prob": 0.00035131978802382946,
+   "words": [
+    {
+     "word": " Nampak",
+     "start": 17.62,
+     "end": 18.22,
+     "probability": 0.9865333239237467
+    },
+    {
+     "word": " kan?",
+     "start": 18.22,
+     "end": 18.38,
+     "probability": 0.9904614090919495
+    },
+    {
+     "word": " Maharoh",
+     "start": 18.74,
+     "end": 19.64,
+     "probability": 0.9983779788017273
+    },
+    {
+     "word": " amruh.",
+     "start": 19.64,
+     "end": 20.6,
+     "probability": 0.8192028999328613
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 20.74,
+   "end": 27.1,
+   "text": " Jadi kalau maharoh ni dia guna secara lembut kan? Kita sebut ni secara lembut.",
+   "tokens": [
+    51414,
+    21662,
+    20218,
+    463,
+    5854,
+    1445,
+    3867,
+    6801,
+    3874,
+    64,
+    907,
+    2419,
+    7495,
+    5955,
+    4608,
+    30,
+    27329,
+    369,
+    5955,
+    3867,
+    907,
+    2419,
+    7495,
+    5955,
+    13,
+    51733
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2783996370103624,
+   "compression_ratio": 1.5732484076433122,
+   "no_speech_prob": 0.00035131978802382946,
+   "words": [
+    {
+     "word": " Jadi",
+     "start": 20.74,
+     "end": 21.22,
+     "probability": 0.990250825881958
+    },
+    {
+     "word": " kalau",
+     "start": 21.22,
+     "end": 21.5,
+     "probability": 0.7470158338546753
+    },
+    {
+     "word": " maharoh",
+     "start": 21.5,
+     "end": 22.7,
+     "probability": 0.9436508615811666
+    },
+    {
+     "word": " ni",
+     "start": 22.7,
+     "end": 22.88,
+     "probability": 0.9967394471168518
+    },
+    {
+     "word": " dia",
+     "start": 22.88,
+     "end": 23.1,
+     "probability": 0.7754328846931458
+    },
+    {
+     "word": " guna",
+     "start": 23.1,
+     "end": 23.9,
+     "probability": 0.9815628230571747
+    },
+    {
+     "word": " secara",
+     "start": 23.9,
+     "end": 24.62,
+     "probability": 0.999829113483429
+    },
+    {
+     "word": " lembut",
+     "start": 24.62,
+     "end": 25.22,
+     "probability": 0.9991093873977661
+    },
+    {
+     "word": " kan?",
+     "start": 25.22,
+     "end": 25.4,
+     "probability": 0.9778732061386108
+    },
+    {
+     "word": " Kita",
+     "start": 25.58,
+     "end": 25.88,
+     "probability": 0.9695334434509277
+    },
+    {
+     "word": " sebut",
+     "start": 25.88,
+     "end": 26.22,
+     "probability": 0.9968737363815308
+    },
+    {
+     "word": " ni",
+     "start": 26.22,
+     "end": 26.38,
+     "probability": 0.9849550724029541
+    },
+    {
+     "word": " secara",
+     "start": 26.38,
+     "end": 26.66,
+     "probability": 0.9998802244663239
+    },
+    {
+     "word": " lembut.",
+     "start": 26.66,
+     "end": 27.1,
+     "probability": 0.9996921718120575
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 2710,
+   "start": 27.1,
+   "end": 29.9,
+   "text": " Kalau Amru ni dia hentian yang jelas",
+   "tokens": [
+    50365,
+    36366,
+    2012,
+    894,
+    3867,
+    6801,
+    276,
+    317,
+    952,
+    5581,
+    361,
+    32098,
+    50516
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38896838356466856,
+   "compression_ratio": 1.015625,
+   "no_speech_prob": 0.09772323071956635,
+   "words": [
+    {
+     "word": " Kalau",
+     "start": 27.1,
+     "end": 27.72,
+     "probability": 0.7743275761604309
+    },
+    {
+     "word": " Amru",
+     "start": 27.72,
+     "end": 28.14,
+     "probability": 0.5179471373558044
+    },
+    {
+     "word": " ni",
+     "start": 28.14,
+     "end": 28.32,
+     "probability": 0.8901519775390625
+    },
+    {
+     "word": " dia",
+     "start": 28.32,
+     "end": 28.56,
+     "probability": 0.74433833360672
+    },
+    {
+     "word": " hentian",
+     "start": 28.56,
+     "end": 29.1,
+     "probability": 0.9611291289329529
+    },
+    {
+     "word": " yang",
+     "start": 29.1,
+     "end": 29.28,
+     "probability": 0.9860658645629883
+    },
+    {
+     "word": " jelas",
+     "start": 29.28,
+     "end": 29.9,
+     "probability": 0.9917530119419098
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 2710,
+   "start": 29.9,
+   "end": 30.9,
+   "text": " Amru",
+   "tokens": [
+    50516,
+    2012,
+    894,
+    50560
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38896838356466856,
+   "compression_ratio": 1.015625,
+   "no_speech_prob": 0.09772323071956635,
+   "words": [
+    {
+     "word": " Amru",
+     "start": 29.9,
+     "end": 30.9,
+     "probability": 0.7051999121904373
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 2710,
+   "start": 30.9,
+   "end": 32.28,
+   "text": " Faham?",
+   "tokens": [
+    50560,
+    479,
+    545,
+    335,
+    30,
+    50625
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38896838356466856,
+   "compression_ratio": 1.015625,
+   "no_speech_prob": 0.09772323071956635,
+   "words": [
+    {
+     "word": " Faham?",
+     "start": 30.9,
+     "end": 32.28,
+     "probability": 0.7931659519672394
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 2710,
+   "start": 32.3,
+   "end": 32.8,
+   "text": " Faham",
+   "tokens": [
+    50638,
+    479,
+    545,
+    335,
+    50654
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38896838356466856,
+   "compression_ratio": 1.015625,
+   "no_speech_prob": 0.09772323071956635,
+   "words": [
+    {
+     "word": " Faham",
+     "start": 32.3,
+     "end": 32.8,
+     "probability": 0.9009841879208883
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 2710,
+   "start": 32.8,
+   "end": 34.04,
+   "text": " Okey tetap",
+   "tokens": [
+    50654,
+    38544,
+    23319,
+    569,
+    50715
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.38896838356466856,
+   "compression_ratio": 1.015625,
+   "no_speech_prob": 0.09772323071956635,
+   "words": [
+    {
+     "word": " Okey",
+     "start": 32.8,
+     "end": 33.16,
+     "probability": 0.32620447874069214
+    },
+    {
+     "word": " tetap",
+     "start": 33.16,
+     "end": 34.04,
+     "probability": 0.7446039021015167
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

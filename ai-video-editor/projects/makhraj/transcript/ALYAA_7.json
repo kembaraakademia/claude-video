@@ -1,0 +1,299 @@
+{
+ "text": " Baiklah, terima kasih atas kerjasama dan jawapan yang diberikan. Saya harap dengan penerangan hari ini nak bantu kita untuk kenal dengan lebih jelas cara sebutan huruf zuat dan huruf tuat. Baik, sama-sama.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 11.02,
+   "text": " Baiklah, terima kasih atas kerjasama dan jawapan yang diberikan. Saya harap dengan penerangan hari ini nak bantu kita untuk kenal dengan lebih jelas cara sebutan huruf zuat dan huruf tuat.",
+   "tokens": [
+    50365,
+    6777,
+    1035,
+    14918,
+    11,
+    1796,
+    4775,
+    35894,
+    412,
+    296,
+    19377,
+    19221,
+    2404,
+    3277,
+    18162,
+    3140,
+    5581,
+    1026,
+    607,
+    16048,
+    13,
+    16568,
+    2233,
+    569,
+    13877,
+    3435,
+    260,
+    17017,
+    33264,
+    7408,
+    20332,
+    272,
+    47846,
+    8965,
+    12711,
+    18787,
+    304,
+    13877,
+    20451,
+    361,
+    32098,
+    10962,
+    369,
+    5955,
+    282,
+    2756,
+    2947,
+    2164,
+    267,
+    3277,
+    2756,
+    2947,
+    2604,
+    267,
+    13,
+    50920
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11129761464668042,
+   "compression_ratio": 1.4335664335664335,
+   "no_speech_prob": 0.0006944846245460212,
+   "words": [
+    {
+     "word": " Baiklah,",
+     "start": 0.0,
+     "end": 0.36,
+     "probability": 0.925446629524231
+    },
+    {
+     "word": " terima",
+     "start": 0.38,
+     "end": 0.66,
+     "probability": 0.999715268611908
+    },
+    {
+     "word": " kasih",
+     "start": 0.66,
+     "end": 0.92,
+     "probability": 0.99991774559021
+    },
+    {
+     "word": " atas",
+     "start": 0.92,
+     "end": 1.3,
+     "probability": 0.9966332912445068
+    },
+    {
+     "word": " kerjasama",
+     "start": 1.3,
+     "end": 1.68,
+     "probability": 0.9967985153198242
+    },
+    {
+     "word": " dan",
+     "start": 1.68,
+     "end": 1.98,
+     "probability": 0.7135695219039917
+    },
+    {
+     "word": " jawapan",
+     "start": 1.98,
+     "end": 2.5,
+     "probability": 0.909085750579834
+    },
+    {
+     "word": " yang",
+     "start": 2.5,
+     "end": 2.66,
+     "probability": 0.9807496666908264
+    },
+    {
+     "word": " diberikan.",
+     "start": 2.66,
+     "end": 3.26,
+     "probability": 0.9907257358233134
+    },
+    {
+     "word": " Saya",
+     "start": 3.36,
+     "end": 3.96,
+     "probability": 0.9691979885101318
+    },
+    {
+     "word": " harap",
+     "start": 3.96,
+     "end": 4.4,
+     "probability": 0.9999436736106873
+    },
+    {
+     "word": " dengan",
+     "start": 4.4,
+     "end": 4.52,
+     "probability": 0.9985764026641846
+    },
+    {
+     "word": " penerangan",
+     "start": 4.52,
+     "end": 5.12,
+     "probability": 0.9987114866574606
+    },
+    {
+     "word": " hari",
+     "start": 5.12,
+     "end": 5.4,
+     "probability": 0.9998533725738525
+    },
+    {
+     "word": " ini",
+     "start": 5.4,
+     "end": 5.78,
+     "probability": 0.9133236408233643
+    },
+    {
+     "word": " nak",
+     "start": 5.78,
+     "end": 6.04,
+     "probability": 0.33734846115112305
+    },
+    {
+     "word": " bantu",
+     "start": 6.04,
+     "end": 6.42,
+     "probability": 0.9980549812316895
+    },
+    {
+     "word": " kita",
+     "start": 6.42,
+     "end": 6.68,
+     "probability": 0.9995139837265015
+    },
+    {
+     "word": " untuk",
+     "start": 6.68,
+     "end": 7.2,
+     "probability": 0.9983391761779785
+    },
+    {
+     "word": " kenal",
+     "start": 7.2,
+     "end": 8.06,
+     "probability": 0.9985274374485016
+    },
+    {
+     "word": " dengan",
+     "start": 8.06,
+     "end": 8.18,
+     "probability": 0.9994049072265625
+    },
+    {
+     "word": " lebih",
+     "start": 8.18,
+     "end": 8.48,
+     "probability": 0.9996850490570068
+    },
+    {
+     "word": " jelas",
+     "start": 8.48,
+     "end": 8.84,
+     "probability": 0.9912892878055573
+    },
+    {
+     "word": " cara",
+     "start": 8.84,
+     "end": 9.2,
+     "probability": 0.9967154264450073
+    },
+    {
+     "word": " sebutan",
+     "start": 9.2,
+     "end": 9.76,
+     "probability": 0.9924130837122599
+    },
+    {
+     "word": " huruf",
+     "start": 9.76,
+     "end": 10.04,
+     "probability": 0.9950115978717804
+    },
+    {
+     "word": " zuat",
+     "start": 10.04,
+     "end": 10.28,
+     "probability": 0.5155271142721176
+    },
+    {
+     "word": " dan",
+     "start": 10.28,
+     "end": 10.42,
+     "probability": 0.999613344669342
+    },
+    {
+     "word": " huruf",
+     "start": 10.42,
+     "end": 10.76,
+     "probability": 0.9994811117649078
+    },
+    {
+     "word": " tuat.",
+     "start": 10.76,
+     "end": 11.02,
+     "probability": 0.7757497727870941
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 11.2,
+   "end": 12.34,
+   "text": " Baik, sama-sama.",
+   "tokens": [
+    50946,
+    6777,
+    1035,
+    11,
+    17768,
+    12,
+    37275,
+    13,
+    50986
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11129761464668042,
+   "compression_ratio": 1.4335664335664335,
+   "no_speech_prob": 0.0006944846245460212,
+   "words": [
+    {
+     "word": " Baik,",
+     "start": 11.2,
+     "end": 11.8,
+     "probability": 0.9987668395042419
+    },
+    {
+     "word": " sama",
+     "start": 11.8,
+     "end": 12.0,
+     "probability": 0.9872937202453613
+    },
+    {
+     "word": "-sama.",
+     "start": 12.0,
+     "end": 12.34,
+     "probability": 0.9998543858528137
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

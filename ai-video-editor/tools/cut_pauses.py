@@ -62,6 +62,12 @@ def quiet_mask(audio, hop=0.01, rel_db=28.0):
     return db < thr, hop, thr
 
 
+def quiet_db_levels(audio, hop=0.01):
+    n = int(SR * hop)
+    frames = len(audio) // n
+    return 20 * np.log10(np.sqrt(np.mean(audio[: frames * n].reshape(frames, n) ** 2, axis=1) + 1e-12))
+
+
 def plan_cuts(words, audio, dur, a):
     quiet, hop, thr = quiet_mask(audio, rel_db=a.quiet_db)
     protect = np.zeros_like(quiet)              # frames that belong to (padded) words
@@ -81,7 +87,32 @@ def plan_cuts(words, audio, dur, a):
             drop[int(s / hop):int(e / hop) + 1] = True
         else:
             protect[i0:i1] = True
-    cuttable = (quiet & ~protect) | drop
+    # In gaps between Whisper words, a softer threshold applies (background noise / room tone between
+    # sentences is not speech even when it is not fully quiet).
+    n_ = len(quiet)
+    db = quiet_db_levels(audio, hop)
+    speech = np.percentile(db, 90)
+    gapmask = np.zeros(n_, bool)
+    for (_, s1, e1), (_, s2, e2) in zip(words, words[1:]):
+        if s2 - e1 > 0.2:
+            gapmask[int(e1 / hop):int(s2 / hop)] = True
+    if words:
+        gapmask[:int(words[0][1] / hop)] = True
+        gapmask[int(words[-1][2] / hop):] = True
+    soft = db < speech - a.gap_db
+    cuttable = ((quiet | (gapmask & soft)) & ~protect) | drop
+    # bridge tiny non-quiet blips (< 0.12 s) inside a pause so noise doesn't split it
+    i = 0
+    while i < n_:
+        if cuttable[i]:
+            i += 1
+            continue
+        j = i
+        while j < n_ and not cuttable[j]:
+            j += 1
+        if 0 < i and j < n_ and (j - i) * hop < 0.12 and not protect[i:j].any():
+            cuttable[i:j] = True
+        i = j
 
     # find runs of cuttable frames; shorten long ones to keep_gap (centre of the gap is removed)
     cuts = []
@@ -108,6 +139,20 @@ def plan_cuts(words, audio, dur, a):
                 cuts.append((round(cs, 3), round(ce, 3), "filler" if is_filler else "pause"))
         i = j
 
+    for rng in (a.drop or "").split(","):          # manual edits: remove these ranges (source seconds)
+        if rng.strip():
+            x, y = (float(v) for v in rng.split("-"))
+            cuts.append((round(x, 3), round(min(y, dur), 3), "edit"))
+    # merge overlapping cuts
+    cuts.sort()
+    merged = []
+    for c in cuts:
+        if merged and c[0] <= merged[-1][1]:
+            pc = merged[-1]
+            merged[-1] = (pc[0], max(pc[1], c[1]), "edit" if "edit" in (pc[2], c[2]) else pc[2])
+        else:
+            merged.append(c)
+    cuts = merged
     keep_segs, t = [], 0.0
     for cs, ce, _ in cuts:
         if cs - t > a.min_keep:
@@ -129,21 +174,27 @@ def remap(t, segs):
 
 
 def render(src, dst, segs, fade=0.015):
-    parts, labels = [], []
-    for k, (s, e) in enumerate(segs):
-        d = e - s
-        parts.append(f"[0:v]trim=start={s:.3f}:end={e:.3f},setpts=PTS-STARTPTS[v{k}]")
-        parts.append(f"[0:a]atrim=start={s:.3f}:end={e:.3f},asetpts=PTS-STARTPTS,"
-                     f"afade=t=in:st=0:d={fade},afade=t=out:st={max(0, d - fade):.3f}:d={fade}[a{k}]")
-        labels.append(f"[v{k}][a{k}]")
-    graph = ";".join(parts) + f";{''.join(labels)}concat=n={len(segs)}:v=1:a=1[v][a]"
-    script = pathlib.Path(dst).with_suffix(".filter.txt")
-    script.write_text(graph)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_complex_script", str(script),
-                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst)],
-                   check=True)
-    script.unlink()
+    """Encode each kept segment separately (accurate seek, tiny audio fades), then join with the concat
+    demuxer. Low memory even for long 1080p60 sources (a single filter graph with many trims buffers
+    raw frames and can run out of memory)."""
+    import tempfile
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                            "stream=r_frame_rate", "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout
+    fps = probe.strip().split("\n")[0] or "30"
+    with tempfile.TemporaryDirectory(dir=pathlib.Path(dst).parent) as td:
+        td = pathlib.Path(td)
+        listing = []
+        for k, (s, e) in enumerate(segs):
+            d = e - s
+            part = td / f"p{k:04d}.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-i", str(src), "-t", f"{d:.3f}",
+                            "-af", f"afade=t=in:st=0:d={fade},afade=t=out:st={max(0, d - fade):.3f}:d={fade}",
+                            "-r", fps, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(part)], check=True)
+            listing.append(f"file '{part.name}'")
+        (td / "list.txt").write_text("\n".join(listing) + "\n")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(td / "list.txt"),
+                        "-c", "copy", "-movflags", "+faststart", str(dst)], check=True)
 
 
 def main():
@@ -160,7 +211,10 @@ def main():
     ap.add_argument("--min-keep", type=float, default=0.15)
     ap.add_argument("--quiet-db", type=float, default=28.0,
                     help="pause = this many dB below loud speech (default 28; use ~20 for noisy outdoor audio)")
+    ap.add_argument("--gap-db", type=float, default=14.0,
+                    help="inside gaps between words, sound this many dB below speech counts as pause (default 14)")
     ap.add_argument("--fillers", action="store_true", help="also remove filler words (err, emm, aaa...)")
+    ap.add_argument("--drop", default="", help="extra ranges to remove, e.g. '12.5-15.0,40.2-41.0' (source seconds)")
     ap.add_argument("--dry-run", action="store_true", help="only print the cut list")
     a = ap.parse_args()
 

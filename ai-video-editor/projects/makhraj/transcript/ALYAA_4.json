@@ -1,0 +1,567 @@
+{
+ "text": " Okey, jadi saya nak tanya, apakah perbezaan antara kedua-dua huruf ni? Okey, bagi huruf zot, cara sebutan adalah angkat hujung lidah ke arah hujung gigi atas, manakala zot pula menggunakan tepi lidah pada geraham atas. Okey, jadinya walaupun kedua-duanya disebut dengan bunyi yang tebal, tempat keluar huruf tersebut adalah berbeza. Angkat dulu tu, aku nak kata dulu.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.62,
+   "text": " Okey, jadi saya nak tanya, apakah perbezaan antara kedua-dua huruf ni?",
+   "tokens": [
+    50365,
+    38544,
+    11,
+    19399,
+    9160,
+    20332,
+    256,
+    8791,
+    11,
+    1882,
+    40060,
+    680,
+    650,
+    2394,
+    282,
+    2511,
+    2419,
+    42472,
+    4398,
+    12,
+    769,
+    64,
+    2756,
+    2947,
+    3867,
+    30,
+    50600
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15961906605197074,
+   "compression_ratio": 1.68348623853211,
+   "no_speech_prob": 0.00036657816963270307,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 0.0,
+     "end": 0.26,
+     "probability": 0.4354438781738281
+    },
+    {
+     "word": " jadi",
+     "start": 0.32,
+     "end": 0.84,
+     "probability": 0.9847428798675537
+    },
+    {
+     "word": " saya",
+     "start": 0.84,
+     "end": 1.34,
+     "probability": 0.8236988186836243
+    },
+    {
+     "word": " nak",
+     "start": 1.34,
+     "end": 1.52,
+     "probability": 0.9990099668502808
+    },
+    {
+     "word": " tanya,",
+     "start": 1.52,
+     "end": 1.86,
+     "probability": 0.9999026656150818
+    },
+    {
+     "word": " apakah",
+     "start": 1.92,
+     "end": 2.46,
+     "probability": 0.9875331521034241
+    },
+    {
+     "word": " perbezaan",
+     "start": 2.46,
+     "end": 3.16,
+     "probability": 0.9993424117565155
+    },
+    {
+     "word": " antara",
+     "start": 3.16,
+     "end": 3.54,
+     "probability": 0.9997793138027191
+    },
+    {
+     "word": " kedua",
+     "start": 3.54,
+     "end": 4.06,
+     "probability": 0.9988026320934296
+    },
+    {
+     "word": "-dua",
+     "start": 4.06,
+     "end": 4.2,
+     "probability": 0.9991059501965841
+    },
+    {
+     "word": " huruf",
+     "start": 4.2,
+     "end": 4.46,
+     "probability": 0.998501718044281
+    },
+    {
+     "word": " ni?",
+     "start": 4.46,
+     "end": 4.62,
+     "probability": 0.6023091673851013
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 5.540000000000002,
+   "end": 11.42,
+   "text": " Okey, bagi huruf zot, cara sebutan adalah angkat hujung lidah ke arah hujung gigi atas,",
+   "tokens": [
+    50643,
+    38544,
+    11,
+    3411,
+    72,
+    2756,
+    2947,
+    710,
+    310,
+    11,
+    10962,
+    369,
+    5955,
+    282,
+    23555,
+    2562,
+    20876,
+    2137,
+    29773,
+    10252,
+    545,
+    803,
+    15186,
+    71,
+    2137,
+    29773,
+    8741,
+    72,
+    412,
+    296,
+    11,
+    50938
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15961906605197074,
+   "compression_ratio": 1.68348623853211,
+   "no_speech_prob": 0.00036657816963270307,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 5.540000000000002,
+     "end": 6.14,
+     "probability": 0.9931788444519043
+    },
+    {
+     "word": " bagi",
+     "start": 6.2,
+     "end": 6.7,
+     "probability": 0.9998074173927307
+    },
+    {
+     "word": " huruf",
+     "start": 6.7,
+     "end": 7.04,
+     "probability": 0.9992859661579132
+    },
+    {
+     "word": " zot,",
+     "start": 7.04,
+     "end": 7.38,
+     "probability": 0.525368332862854
+    },
+    {
+     "word": " cara",
+     "start": 7.4,
+     "end": 8.2,
+     "probability": 0.9976724982261658
+    },
+    {
+     "word": " sebutan",
+     "start": 8.2,
+     "end": 8.74,
+     "probability": 0.9755467573801676
+    },
+    {
+     "word": " adalah",
+     "start": 8.74,
+     "end": 8.86,
+     "probability": 0.9853627681732178
+    },
+    {
+     "word": " angkat",
+     "start": 8.86,
+     "end": 9.48,
+     "probability": 0.985424816608429
+    },
+    {
+     "word": " hujung",
+     "start": 9.48,
+     "end": 9.76,
+     "probability": 0.9819457828998566
+    },
+    {
+     "word": " lidah",
+     "start": 9.76,
+     "end": 10.1,
+     "probability": 0.9989530146121979
+    },
+    {
+     "word": " ke",
+     "start": 10.1,
+     "end": 10.2,
+     "probability": 0.9988616704940796
+    },
+    {
+     "word": " arah",
+     "start": 10.2,
+     "end": 10.5,
+     "probability": 0.9994019567966461
+    },
+    {
+     "word": " hujung",
+     "start": 10.5,
+     "end": 10.74,
+     "probability": 0.9991240203380585
+    },
+    {
+     "word": " gigi",
+     "start": 10.74,
+     "end": 10.9,
+     "probability": 0.8632512390613556
+    },
+    {
+     "word": " atas,",
+     "start": 10.9,
+     "end": 11.42,
+     "probability": 0.9998598396778107
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 11.44,
+   "end": 15.6,
+   "text": " manakala zot pula menggunakan tepi lidah pada geraham atas.",
+   "tokens": [
+    50959,
+    587,
+    514,
+    5159,
+    710,
+    310,
+    280,
+    3780,
+    15330,
+    7414,
+    14910,
+    535,
+    22630,
+    10252,
+    545,
+    26069,
+    5713,
+    545,
+    335,
+    412,
+    296,
+    13,
+    51150
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15961906605197074,
+   "compression_ratio": 1.68348623853211,
+   "no_speech_prob": 0.00036657816963270307,
+   "words": [
+    {
+     "word": " manakala",
+     "start": 11.44,
+     "end": 12.22,
+     "probability": 0.9886410633722941
+    },
+    {
+     "word": " zot",
+     "start": 12.22,
+     "end": 12.52,
+     "probability": 0.980492502450943
+    },
+    {
+     "word": " pula",
+     "start": 12.52,
+     "end": 12.74,
+     "probability": 0.9947685599327087
+    },
+    {
+     "word": " menggunakan",
+     "start": 12.74,
+     "end": 13.92,
+     "probability": 0.9920748472213745
+    },
+    {
+     "word": " tepi",
+     "start": 13.92,
+     "end": 14.24,
+     "probability": 0.9962543845176697
+    },
+    {
+     "word": " lidah",
+     "start": 14.24,
+     "end": 14.54,
+     "probability": 0.9999468922615051
+    },
+    {
+     "word": " pada",
+     "start": 14.54,
+     "end": 14.74,
+     "probability": 0.9991040825843811
+    },
+    {
+     "word": " geraham",
+     "start": 14.74,
+     "end": 15.16,
+     "probability": 0.9739428957303365
+    },
+    {
+     "word": " atas.",
+     "start": 15.16,
+     "end": 15.6,
+     "probability": 0.9999762177467346
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 15.7,
+   "end": 22.54,
+   "text": " Okey, jadinya walaupun kedua-duanya disebut dengan bunyi yang tebal, tempat keluar huruf tersebut adalah berbeza.",
+   "tokens": [
+    51172,
+    38544,
+    11,
+    361,
+    345,
+    28507,
+    261,
+    5159,
+    34572,
+    42472,
+    4398,
+    12,
+    769,
+    8791,
+    3814,
+    5955,
+    13877,
+    6702,
+    8461,
+    5581,
+    535,
+    2645,
+    11,
+    1383,
+    11584,
+    43365,
+    2756,
+    2947,
+    1796,
+    405,
+    5955,
+    23555,
+    5948,
+    650,
+    2394,
+    13,
+    51500
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15961906605197074,
+   "compression_ratio": 1.68348623853211,
+   "no_speech_prob": 0.00036657816963270307,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 15.7,
+     "end": 16.3,
+     "probability": 0.9985678195953369
+    },
+    {
+     "word": " jadinya",
+     "start": 16.42,
+     "end": 16.92,
+     "probability": 0.9996068676312765
+    },
+    {
+     "word": " walaupun",
+     "start": 16.92,
+     "end": 17.58,
+     "probability": 0.9753984808921814
+    },
+    {
+     "word": " kedua",
+     "start": 17.58,
+     "end": 18.0,
+     "probability": 0.9986104071140289
+    },
+    {
+     "word": "-duanya",
+     "start": 18.0,
+     "end": 18.34,
+     "probability": 0.9982954462369283
+    },
+    {
+     "word": " disebut",
+     "start": 18.34,
+     "end": 18.84,
+     "probability": 0.9998622238636017
+    },
+    {
+     "word": " dengan",
+     "start": 18.84,
+     "end": 19.0,
+     "probability": 0.9998459815979004
+    },
+    {
+     "word": " bunyi",
+     "start": 19.0,
+     "end": 19.3,
+     "probability": 0.9957859218120575
+    },
+    {
+     "word": " yang",
+     "start": 19.3,
+     "end": 19.38,
+     "probability": 0.5603890419006348
+    },
+    {
+     "word": " tebal,",
+     "start": 19.38,
+     "end": 19.78,
+     "probability": 0.9942242503166199
+    },
+    {
+     "word": " tempat",
+     "start": 19.84,
+     "end": 20.62,
+     "probability": 0.9996814131736755
+    },
+    {
+     "word": " keluar",
+     "start": 20.62,
+     "end": 20.82,
+     "probability": 0.9911455512046814
+    },
+    {
+     "word": " huruf",
+     "start": 20.82,
+     "end": 21.18,
+     "probability": 0.9995704293251038
+    },
+    {
+     "word": " tersebut",
+     "start": 21.18,
+     "end": 21.52,
+     "probability": 0.9989807407061259
+    },
+    {
+     "word": " adalah",
+     "start": 21.52,
+     "end": 21.76,
+     "probability": 0.999934196472168
+    },
+    {
+     "word": " berbeza.",
+     "start": 21.76,
+     "end": 22.54,
+     "probability": 0.9997842311859131
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 24.500000000000004,
+   "end": 26.1,
+   "text": " Angkat dulu tu, aku nak kata dulu.",
+   "tokens": [
+    51598,
+    4521,
+    20876,
+    31643,
+    2604,
+    11,
+    21093,
+    20332,
+    350,
+    3274,
+    31643,
+    13,
+    51673
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.15961906605197074,
+   "compression_ratio": 1.68348623853211,
+   "no_speech_prob": 0.00036657816963270307,
+   "words": [
+    {
+     "word": " Angkat",
+     "start": 24.500000000000004,
+     "end": 25.1,
+     "probability": 0.9959297478199005
+    },
+    {
+     "word": " dulu",
+     "start": 25.1,
+     "end": 25.24,
+     "probability": 0.3711361289024353
+    },
+    {
+     "word": " tu,",
+     "start": 25.24,
+     "end": 25.42,
+     "probability": 0.5853909850120544
+    },
+    {
+     "word": " aku",
+     "start": 25.46,
+     "end": 25.62,
+     "probability": 0.981090784072876
+    },
+    {
+     "word": " nak",
+     "start": 25.62,
+     "end": 25.78,
+     "probability": 0.597095251083374
+    },
+    {
+     "word": " kata",
+     "start": 25.78,
+     "end": 26.0,
+     "probability": 0.3766208589076996
+    },
+    {
+     "word": " dulu.",
+     "start": 26.0,
+     "end": 26.1,
+     "probability": 0.3004637658596039
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

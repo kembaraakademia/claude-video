@@ -1,0 +1,408 @@
+{
+ "text": " Okey, yang kedua, pada pendapat saudari lah, mengapa pentingnya untuk kita mempelajari makhraj huruf ni dengan betul? Terutamanya ketika kita nak membaca al-faiz. Pada pendapat saya, makhraj huruf ni boleh dipelajari sebab kalau tak belajar, mungkin masa kita mengajar Al-Quran tu boleh tersalah maksud.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 13.4,
+   "text": " Okey, yang kedua, pada pendapat saudari lah, mengapa pentingnya untuk kita mempelajari makhraj huruf ni dengan betul? Terutamanya ketika kita nak membaca al-faiz.",
+   "tokens": [
+    50365,
+    38544,
+    11,
+    5581,
+    42472,
+    4398,
+    11,
+    26069,
+    12179,
+    22602,
+    47863,
+    3504,
+    26532,
+    11,
+    15330,
+    7961,
+    16834,
+    278,
+    7457,
+    12711,
+    8965,
+    1334,
+    20071,
+    1805,
+    3504,
+    963,
+    71,
+    48690,
+    2756,
+    2947,
+    3867,
+    13877,
+    778,
+    425,
+    30,
+    6564,
+    325,
+    335,
+    8791,
+    14979,
+    5439,
+    8965,
+    20332,
+    27942,
+    6628,
+    419,
+    12,
+    11771,
+    590,
+    13,
+    51041
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11693161050068963,
+   "compression_ratio": 1.6203208556149733,
+   "no_speech_prob": 0.0003059736918658018,
+   "words": [
+    {
+     "word": " Okey,",
+     "start": 0.0,
+     "end": 0.8,
+     "probability": 0.32501599192619324
+    },
+    {
+     "word": " yang",
+     "start": 0.92,
+     "end": 1.08,
+     "probability": 0.998897910118103
+    },
+    {
+     "word": " kedua,",
+     "start": 1.08,
+     "end": 1.64,
+     "probability": 0.9991773366928101
+    },
+    {
+     "word": " pada",
+     "start": 1.7,
+     "end": 2.64,
+     "probability": 0.9960998296737671
+    },
+    {
+     "word": " pendapat",
+     "start": 2.64,
+     "end": 3.5,
+     "probability": 0.9968458116054535
+    },
+    {
+     "word": " saudari",
+     "start": 3.5,
+     "end": 4.04,
+     "probability": 0.8121392130851746
+    },
+    {
+     "word": " lah,",
+     "start": 4.04,
+     "end": 4.3,
+     "probability": 0.7721633315086365
+    },
+    {
+     "word": " mengapa",
+     "start": 4.36,
+     "end": 5.3,
+     "probability": 0.9940790235996246
+    },
+    {
+     "word": " pentingnya",
+     "start": 5.3,
+     "end": 6.54,
+     "probability": 0.9969241221745809
+    },
+    {
+     "word": " untuk",
+     "start": 6.54,
+     "end": 6.76,
+     "probability": 0.9935322999954224
+    },
+    {
+     "word": " kita",
+     "start": 6.76,
+     "end": 7.08,
+     "probability": 0.9996954202651978
+    },
+    {
+     "word": " mempelajari",
+     "start": 7.08,
+     "end": 8.04,
+     "probability": 0.9990107864141464
+    },
+    {
+     "word": " makhraj",
+     "start": 8.04,
+     "end": 8.38,
+     "probability": 0.5323975384235382
+    },
+    {
+     "word": " huruf",
+     "start": 8.38,
+     "end": 8.84,
+     "probability": 0.9900108873844147
+    },
+    {
+     "word": " ni",
+     "start": 8.84,
+     "end": 9.06,
+     "probability": 0.7376506924629211
+    },
+    {
+     "word": " dengan",
+     "start": 9.06,
+     "end": 9.54,
+     "probability": 0.9975276589393616
+    },
+    {
+     "word": " betul?",
+     "start": 9.54,
+     "end": 9.96,
+     "probability": 0.9994377791881561
+    },
+    {
+     "word": " Terutamanya",
+     "start": 10.54,
+     "end": 11.42,
+     "probability": 0.9990003705024719
+    },
+    {
+     "word": " ketika",
+     "start": 11.42,
+     "end": 11.94,
+     "probability": 0.998687356710434
+    },
+    {
+     "word": " kita",
+     "start": 11.94,
+     "end": 12.38,
+     "probability": 0.9999067783355713
+    },
+    {
+     "word": " nak",
+     "start": 12.38,
+     "end": 12.58,
+     "probability": 0.9998743534088135
+    },
+    {
+     "word": " membaca",
+     "start": 12.58,
+     "end": 12.9,
+     "probability": 0.8395740687847137
+    },
+    {
+     "word": " al",
+     "start": 12.9,
+     "end": 13.14,
+     "probability": 0.2063874453306198
+    },
+    {
+     "word": "-faiz.",
+     "start": 13.14,
+     "end": 13.4,
+     "probability": 0.2988850350181262
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 14.26,
+   "end": 27.14,
+   "text": " Pada pendapat saya, makhraj huruf ni boleh dipelajari sebab kalau tak belajar, mungkin masa kita mengajar Al-Quran tu boleh tersalah maksud.",
+   "tokens": [
+    51078,
+    430,
+    1538,
+    12179,
+    22602,
+    9160,
+    11,
+    963,
+    71,
+    48690,
+    2756,
+    2947,
+    3867,
+    25835,
+    10460,
+    338,
+    1805,
+    3504,
+    369,
+    24301,
+    20218,
+    991,
+    312,
+    875,
+    10150,
+    11,
+    32633,
+    29216,
+    8965,
+    15330,
+    1805,
+    289,
+    967,
+    12,
+    48,
+    12125,
+    2604,
+    25835,
+    256,
+    433,
+    16434,
+    963,
+    49800,
+    13,
+    51726
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.11693161050068963,
+   "compression_ratio": 1.6203208556149733,
+   "no_speech_prob": 0.0003059736918658018,
+   "words": [
+    {
+     "word": " Pada",
+     "start": 13.96,
+     "end": 14.4,
+     "probability": 0.9980982840061188
+    },
+    {
+     "word": " pendapat",
+     "start": 14.4,
+     "end": 14.78,
+     "probability": 0.9996380805969238
+    },
+    {
+     "word": " saya,",
+     "start": 14.78,
+     "end": 15.06,
+     "probability": 0.9999667406082153
+    },
+    {
+     "word": " makhraj",
+     "start": 15.5,
+     "end": 16.3,
+     "probability": 0.9889150261878967
+    },
+    {
+     "word": " huruf",
+     "start": 16.3,
+     "end": 18.38,
+     "probability": 0.9989428222179413
+    },
+    {
+     "word": " ni",
+     "start": 18.38,
+     "end": 18.7,
+     "probability": 0.9997257590293884
+    },
+    {
+     "word": " boleh",
+     "start": 18.7,
+     "end": 19.28,
+     "probability": 0.5399379134178162
+    },
+    {
+     "word": " dipelajari",
+     "start": 19.28,
+     "end": 19.86,
+     "probability": 0.9909132122993469
+    },
+    {
+     "word": " sebab",
+     "start": 19.86,
+     "end": 20.24,
+     "probability": 0.9936349093914032
+    },
+    {
+     "word": " kalau",
+     "start": 20.24,
+     "end": 20.72,
+     "probability": 0.9988003969192505
+    },
+    {
+     "word": " tak",
+     "start": 20.72,
+     "end": 21.04,
+     "probability": 0.9997214674949646
+    },
+    {
+     "word": " belajar,",
+     "start": 21.04,
+     "end": 21.62,
+     "probability": 0.9781111677487692
+    },
+    {
+     "word": " mungkin",
+     "start": 21.7,
+     "end": 22.42,
+     "probability": 0.9991400241851807
+    },
+    {
+     "word": " masa",
+     "start": 22.42,
+     "end": 22.82,
+     "probability": 0.9994539618492126
+    },
+    {
+     "word": " kita",
+     "start": 22.82,
+     "end": 23.84,
+     "probability": 0.9996556043624878
+    },
+    {
+     "word": " mengajar",
+     "start": 23.84,
+     "end": 24.76,
+     "probability": 0.9346605738004049
+    },
+    {
+     "word": " Al",
+     "start": 24.76,
+     "end": 24.94,
+     "probability": 0.7290036082267761
+    },
+    {
+     "word": "-Quran",
+     "start": 24.94,
+     "end": 25.28,
+     "probability": 0.992801288763682
+    },
+    {
+     "word": " tu",
+     "start": 25.28,
+     "end": 25.5,
+     "probability": 0.9430824518203735
+    },
+    {
+     "word": " boleh",
+     "start": 25.5,
+     "end": 26.22,
+     "probability": 0.7026063799858093
+    },
+    {
+     "word": " tersalah",
+     "start": 26.22,
+     "end": 26.66,
+     "probability": 0.9997783899307251
+    },
+    {
+     "word": " maksud.",
+     "start": 26.66,
+     "end": 27.14,
+     "probability": 0.9992785453796387
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}

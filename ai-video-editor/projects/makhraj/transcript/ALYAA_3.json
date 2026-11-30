@@ -1,0 +1,498 @@
+{
+ "text": " Untuk seterusnya adalah huruf doi. Untuk menyebut huruf ini, kita perlu meletakkan tepi lidah pada bahagian geraham atas untuk menghasilkan bunyi yang kuat serta tebal dengan tekanan pada makhraj, tempat makhraj. Cuba awak sebut contoh yang ada kat sini. Riyadotu, riyau, dorobah. Nampak dia macam ada tekanan kan dekat geraham atas tu.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 14.4,
+   "text": " Untuk seterusnya adalah huruf doi. Untuk menyebut huruf ini, kita perlu meletakkan tepi lidah pada bahagian geraham atas untuk menghasilkan bunyi yang kuat serta tebal dengan tekanan pada makhraj, tempat makhraj.",
+   "tokens": [
+    50365,
+    8256,
+    2034,
+    992,
+    37287,
+    7457,
+    23555,
+    2756,
+    2947,
+    360,
+    72,
+    13,
+    8256,
+    2034,
+    1706,
+    1200,
+    5955,
+    2756,
+    2947,
+    7408,
+    11,
+    8965,
+    39779,
+    4795,
+    302,
+    514,
+    5225,
+    535,
+    22630,
+    10252,
+    545,
+    26069,
+    12913,
+    559,
+    952,
+    5713,
+    545,
+    335,
+    412,
+    296,
+    12711,
+    15330,
+    12438,
+    388,
+    5225,
+    6702,
+    8461,
+    5581,
+    17807,
+    267,
+    816,
+    1328,
+    535,
+    2645,
+    13877,
+    535,
+    5225,
+    282,
+    26069,
+    963,
+    71,
+    48690,
+    11,
+    1383,
+    11584,
+    963,
+    71,
+    48690,
+    13,
+    51095
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16543044728681075,
+   "compression_ratio": 1.6076555023923444,
+   "no_speech_prob": 0.0007795634446665645,
+   "words": [
+    {
+     "word": " Untuk",
+     "start": 0.0,
+     "end": 0.72,
+     "probability": 0.818640798330307
+    },
+    {
+     "word": " seterusnya",
+     "start": 0.72,
+     "end": 1.36,
+     "probability": 0.9995426535606384
+    },
+    {
+     "word": " adalah",
+     "start": 1.36,
+     "end": 1.56,
+     "probability": 0.9920585751533508
+    },
+    {
+     "word": " huruf",
+     "start": 1.56,
+     "end": 2.0,
+     "probability": 0.9919845759868622
+    },
+    {
+     "word": " doi.",
+     "start": 2.0,
+     "end": 2.18,
+     "probability": 0.4178013652563095
+    },
+    {
+     "word": " Untuk",
+     "start": 2.28,
+     "end": 2.82,
+     "probability": 0.9997093081474304
+    },
+    {
+     "word": " menyebut",
+     "start": 2.82,
+     "end": 3.2,
+     "probability": 0.9621238907178243
+    },
+    {
+     "word": " huruf",
+     "start": 3.2,
+     "end": 3.54,
+     "probability": 0.9996394217014313
+    },
+    {
+     "word": " ini,",
+     "start": 3.54,
+     "end": 3.76,
+     "probability": 0.9943817257881165
+    },
+    {
+     "word": " kita",
+     "start": 3.88,
+     "end": 4.24,
+     "probability": 0.9963403940200806
+    },
+    {
+     "word": " perlu",
+     "start": 4.24,
+     "end": 4.6,
+     "probability": 0.9988962411880493
+    },
+    {
+     "word": " meletakkan",
+     "start": 4.6,
+     "end": 5.22,
+     "probability": 0.999257043004036
+    },
+    {
+     "word": " tepi",
+     "start": 5.22,
+     "end": 5.58,
+     "probability": 0.9976260960102081
+    },
+    {
+     "word": " lidah",
+     "start": 5.58,
+     "end": 5.98,
+     "probability": 0.9975343942642212
+    },
+    {
+     "word": " pada",
+     "start": 5.98,
+     "end": 6.28,
+     "probability": 0.9958661794662476
+    },
+    {
+     "word": " bahagian",
+     "start": 6.28,
+     "end": 6.86,
+     "probability": 0.9997702042261759
+    },
+    {
+     "word": " geraham",
+     "start": 6.86,
+     "end": 7.26,
+     "probability": 0.9768699208895365
+    },
+    {
+     "word": " atas",
+     "start": 7.26,
+     "end": 7.64,
+     "probability": 0.9997552633285522
+    },
+    {
+     "word": " untuk",
+     "start": 7.64,
+     "end": 7.82,
+     "probability": 0.9899449944496155
+    },
+    {
+     "word": " menghasilkan",
+     "start": 7.82,
+     "end": 8.52,
+     "probability": 0.9997597336769104
+    },
+    {
+     "word": " bunyi",
+     "start": 8.52,
+     "end": 8.9,
+     "probability": 0.9990254044532776
+    },
+    {
+     "word": " yang",
+     "start": 8.9,
+     "end": 9.02,
+     "probability": 0.999935507774353
+    },
+    {
+     "word": " kuat",
+     "start": 9.02,
+     "end": 9.28,
+     "probability": 0.9998696148395538
+    },
+    {
+     "word": " serta",
+     "start": 9.28,
+     "end": 9.54,
+     "probability": 0.9917278289794922
+    },
+    {
+     "word": " tebal",
+     "start": 9.54,
+     "end": 10.16,
+     "probability": 0.9985053241252899
+    },
+    {
+     "word": " dengan",
+     "start": 10.16,
+     "end": 10.8,
+     "probability": 0.9365518689155579
+    },
+    {
+     "word": " tekanan",
+     "start": 10.8,
+     "end": 12.4,
+     "probability": 0.9998629093170166
+    },
+    {
+     "word": " pada",
+     "start": 12.4,
+     "end": 12.56,
+     "probability": 0.996390163898468
+    },
+    {
+     "word": " makhraj,",
+     "start": 12.56,
+     "end": 13.02,
+     "probability": 0.3889356975754102
+    },
+    {
+     "word": " tempat",
+     "start": 13.28,
+     "end": 14.12,
+     "probability": 0.9995242059230804
+    },
+    {
+     "word": " makhraj.",
+     "start": 14.12,
+     "end": 14.4,
+     "probability": 0.9984166423479716
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 14.64,
+   "end": 16.5,
+   "text": " Cuba awak sebut contoh yang ada kat sini.",
+   "tokens": [
+    51120,
+    20604,
+    13726,
+    369,
+    5955,
+    660,
+    1445,
+    5581,
+    11063,
+    16536,
+    30368,
+    13,
+    51196
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16543044728681075,
+   "compression_ratio": 1.6076555023923444,
+   "no_speech_prob": 0.0007795634446665645,
+   "words": [
+    {
+     "word": " Cuba",
+     "start": 14.64,
+     "end": 15.16,
+     "probability": 0.9828494191169739
+    },
+    {
+     "word": " awak",
+     "start": 15.16,
+     "end": 15.36,
+     "probability": 0.9929112792015076
+    },
+    {
+     "word": " sebut",
+     "start": 15.36,
+     "end": 15.64,
+     "probability": 0.99953293800354
+    },
+    {
+     "word": " contoh",
+     "start": 15.64,
+     "end": 15.98,
+     "probability": 0.9998562037944794
+    },
+    {
+     "word": " yang",
+     "start": 15.98,
+     "end": 16.06,
+     "probability": 0.9939666986465454
+    },
+    {
+     "word": " ada",
+     "start": 16.06,
+     "end": 16.16,
+     "probability": 0.9964093565940857
+    },
+    {
+     "word": " kat",
+     "start": 16.16,
+     "end": 16.3,
+     "probability": 0.8378949761390686
+    },
+    {
+     "word": " sini.",
+     "start": 16.3,
+     "end": 16.5,
+     "probability": 0.9902474284172058
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 18.64,
+   "end": 20.9,
+   "text": " Riyadotu, riyau, dorobah.",
+   "tokens": [
+    51270,
+    497,
+    4727,
+    345,
+    310,
+    84,
+    11,
+    367,
+    4727,
+    1459,
+    11,
+    26313,
+    996,
+    545,
+    13,
+    51417
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16543044728681075,
+   "compression_ratio": 1.6076555023923444,
+   "no_speech_prob": 0.0007795634446665645,
+   "words": [
+    {
+     "word": " Riyadotu,",
+     "start": 18.64,
+     "end": 19.34,
+     "probability": 0.7042330741882324
+    },
+    {
+     "word": " riyau,",
+     "start": 19.34,
+     "end": 20.04,
+     "probability": 0.6817488471666971
+    },
+    {
+     "word": " dorobah.",
+     "start": 20.06,
+     "end": 20.9,
+     "probability": 0.8048811753590902
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 21.04,
+   "end": 24.56,
+   "text": " Nampak dia macam ada tekanan kan dekat geraham atas tu.",
+   "tokens": [
+    51433,
+    426,
+    1215,
+    514,
+    6801,
+    44921,
+    11063,
+    535,
+    5225,
+    282,
+    4608,
+    368,
+    20876,
+    5713,
+    545,
+    335,
+    412,
+    296,
+    2604,
+    13,
+    51600
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.16543044728681075,
+   "compression_ratio": 1.6076555023923444,
+   "no_speech_prob": 0.0007795634446665645,
+   "words": [
+    {
+     "word": " Nampak",
+     "start": 21.04,
+     "end": 21.74,
+     "probability": 0.7976841330528259
+    },
+    {
+     "word": " dia",
+     "start": 21.74,
+     "end": 21.9,
+     "probability": 0.5960310697555542
+    },
+    {
+     "word": " macam",
+     "start": 21.9,
+     "end": 22.14,
+     "probability": 0.9925152659416199
+    },
+    {
+     "word": " ada",
+     "start": 22.14,
+     "end": 22.32,
+     "probability": 0.9995947480201721
+    },
+    {
+     "word": " tekanan",
+     "start": 22.32,
+     "end": 22.92,
+     "probability": 0.9970446030298868
+    },
+    {
+     "word": " kan",
+     "start": 22.92,
+     "end": 23.04,
+     "probability": 0.5103657245635986
+    },
+    {
+     "word": " dekat",
+     "start": 23.04,
+     "end": 23.42,
+     "probability": 0.9929280877113342
+    },
+    {
+     "word": " geraham",
+     "start": 23.42,
+     "end": 24.04,
+     "probability": 0.9992760618527731
+    },
+    {
+     "word": " atas",
+     "start": 24.04,
+     "end": 24.48,
+     "probability": 0.9999681115150452
+    },
+    {
+     "word": " tu.",
+     "start": 24.48,
+     "end": 24.56,
+     "probability": 0.9515721201896667
+    }
+   ]
+  }
+ ],
+ "language": "ms"
+}
