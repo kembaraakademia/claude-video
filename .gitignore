@@ -12,3 +12,5 @@ ai-video-editor/reference/*.mov
 ai-video-editor/projects/*/*.mp4
 ai-video-editor/projects/makhraj/assets/*.png
 ai-video-editor/projects/makhraj/transcript/*.wav
+ai-video-editor/projects/*/tight/*.mp4
+ai-video-editor/projects/*/tight/*.filter.txt
