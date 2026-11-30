@@ -59,28 +59,28 @@ W_DRB = ("ضَرَبَ", "Daraba", "memukul")
 # dict(stem, t0, t1, kind, title, ...). kind: image(asset, dot) | list(items) | words(words) | points(points, asset)
 PANELS = [
     dict(stem="Permulaan", t0=0.6, t1=8.2, kind="image", title="Makharijul Huruf", asset="intro_diagram"),
-    dict(stem="Permulaan", t0=8.4, t1=90.6, kind="list", title="5 Makhraj Utama", items=[
+    dict(stem="Permulaan", t0=11.8, t1=90.6, kind="list", title="5 Makhraj Utama", items=[
         (12.6, 1, "Al-Khaisyum", "Rongga hidung · dengung (ghunnah)", "ن م"),
         (23.9, 2, "Al-Jauf", "Rongga mulut · huruf mad", "ا و ي"),
         (35.8, 3, "Al-Halq", "Kerongkong · 3 bahagian", "ء ه ع ح غ خ"),
         (63.7, 4, "Al-Lisan", "Lidah · paling banyak huruf", "ق ك ج ش"),
         (75.9, 5, "Asy-Syafatain", "Dua bibir", "ف و ب م")]),
     # Temubual 1
-    dict(stem="Permulaan", t0=122.4, t1=137.2, kind="words", title="Contoh Huruf Ha'",
+    dict(stem="Permulaan", t0=128.9, t1=137.2, kind="words", title="Contoh Huruf Ha'",
          words=[(129.9, *W_MAHR), (131.9, *W_HUDA)]),
-    dict(stem="Permulaan", t0=148.8, t1=160.0, kind="words", title="Contoh Huruf Hamzah",
+    dict(stem="Permulaan", t0=152.4, t1=160.0, kind="words", title="Contoh Huruf Hamzah",
          words=[(153.4, *W_SAAL), (155.2, *W_AMR)]),
-    dict(stem="Permulaan", t0=196.4, t1=234.0, kind="points", title="Ha' vs Hamzah", points=[
+    dict(stem="Permulaan", t0=201.3, t1=234.0, kind="points", title="Ha' vs Hamzah", points=[
         (202.3, "Kedua-duanya keluar dari pangkal halkum (kerongkong)"),
         (214.7, "Ha': tahan sedikit aliran udara, bunyi lembut"),
         (220.9, "Hamzah: aliran udara berhenti sejenak, bunyi jelas"),
         (227.9, "Hamzah ada sedikit getaran, Ha' tiada")]),
     # Temubual 2
-    dict(stem="Permulaan", t0=265.8, t1=277.0, kind="words", title="Contoh Huruf Hamzah",
+    dict(stem="Permulaan", t0=270.6, t1=277.0, kind="words", title="Contoh Huruf Hamzah",
          words=[(271.6, *W_SAAL), (272.6, *W_AMR)]),
-    dict(stem="Permulaan", t0=287.3, t1=302.2, kind="words", title="Contoh Huruf Ha'",
+    dict(stem="Permulaan", t0=293.1, t1=302.2, kind="words", title="Contoh Huruf Ha'",
          words=[(294.1, *W_MAHR), (296.2, *W_HUDA)]),
-    dict(stem="Permulaan", t0=350.0, t1=397.5, kind="points", title="Proses Sebutan", points=[
+    dict(stem="Permulaan", t0=352.0, t1=397.5, kind="points", title="Proses Sebutan", points=[
         (353.0, "Hamzah keluar dari pangkal kerongkong"),
         (356.0, "Hamzah: ada getaran pada peti suara"),
         (372.9, "Hamzah: bergetar dahulu, kemudian terus keluar"),
@@ -88,7 +88,7 @@ PANELS = [
     # AIN — Ha' & Hamzah
     dict(stem="AIN_2", t0=6.7, t1=31.0, kind="image", title="Makhrajul Huruf", asset="intro_diagram"),
     dict(stem="AIN_3", t0=0.0, t1=17.2, kind="image", title="Huruf Ha'", asset="ha_makhraj", dot=(0.58, 0.49)),
-    dict(stem="AIN_3", t0=17.4, t1=39.0, kind="points", title="Cara Sebutan Ha'", points=[
+    dict(stem="AIN_3", t0=21.0, t1=39.0, kind="points", title="Cara Sebutan Ha'", points=[
         (22.0, "Tahan sedikit aliran udara pada akhir tekak"),
         (28.0, "Bunyikan dengan lembut")], asset="ha_tips"),
     dict(stem="AIN_3", t0=39.2, t1=46.9, kind="words", title="Contoh Huruf Ha'", words=[(40.6, *W_HUDA), (41.2, *W_MAHR)]),
@@ -96,10 +96,10 @@ PANELS = [
         (8.0, "Keluar dari dalam tekak, sama seperti Ha'"),
         (17.0, "Hentian suara yang jelas sebelum bunyi vokal"),
         (29.4, "Ha' pula aliran udara yang lembut")], asset="hamzah_makhraj"),
-    dict(stem="AIN_4", t0=37.5, t1=43.5, kind="words", title="Contoh Huruf Hamzah", words=[(40.4, *W_AMR), (41.8, *W_SAAL)]),
-    dict(stem="AIN_5", t0=0.0, t1=27.2, kind="points", title="Kenapa Makhraj Penting?", points=[
+    dict(stem="AIN_4", t0=39.4, t1=43.5, kind="words", title="Contoh Huruf Hamzah", words=[(40.4, *W_AMR), (41.8, *W_SAAL)]),
+    dict(stem="AIN_5", t0=13.0, t1=27.2, kind="points", title="Kenapa Makhraj Penting?", points=[
         (14.0, "Supaya bacaan Al-Quran tidak tersalah maksud")]),
-    dict(stem="AIN_6", t0=0.0, t1=32.4, kind="words", title="Bandingkan Bunyi", words=[(15.7, *W_MAHR), (16.6, *W_AMR)]),
+    dict(stem="AIN_6", t0=14.8, t1=32.4, kind="words", title="Bandingkan Bunyi", words=[(15.7, *W_MAHR), (16.6, *W_AMR)]),
     dict(stem="AIN_7", t0=6.0, t1=44.0, kind="points", title="Rumusan", points=[
         (6.1, "Setiap huruf hijaiyah ada makhraj & cara sebutan tersendiri"),
         (16.8, "Ha' & Hamzah keluar dari tempat yang sama"),
@@ -115,7 +115,7 @@ PANELS = [
         (5.5, "Zha': hujung lidah ke arah hujung gigi atas"),
         (11.4, "Dad: tepi lidah pada geraham atas"),
         (15.7, "Kedua-duanya tebal, tetapi tempat keluarnya berbeza")], asset="dad_tips"),
-    dict(stem="ALYAA_5", t0=3.6, t1=16.0, kind="points", title="Mana Lebih Sukar?", points=[
+    dict(stem="ALYAA_5", t0=7.6, t1=16.0, kind="points", title="Mana Lebih Sukar?", points=[
         (8.6, "Huruf Dad"), (10.7, "Sebutannya lebih kuat dan tebal")]),
     dict(stem="ALYAA_6", t0=7.8, t1=24.0, kind="words", title="Dad & Zha'", words=[(8.8, *W_DRB), (10.0, *W_ZLM)]),
 ]
