@@ -173,28 +173,60 @@ def remap(t, segs):
     return None
 
 
+def probe_fps(src):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate",
+                        "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().split("\n")[0]
+    n, d = (r.split("/") + ["1"])[:2]
+    return float(n) / float(d), r
+
+
+def snap(segs, fps):
+    """Snap segment edges to the frame grid so audio and video are cut at exactly the same instants."""
+    out = []
+    for s, e in segs:
+        a, b = round(s * fps), round(e * fps)
+        if b > a:
+            out.append((a / fps, b / fps))
+    return out
+
+
 def render(src, dst, segs, fade=0.015):
-    """Encode each kept segment separately (accurate seek, tiny audio fades), then join with the concat
-    demuxer. Low memory even for long 1080p60 sources (a single filter graph with many trims buffers
-    raw frames and can run out of memory)."""
-    import tempfile
-    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                            "stream=r_frame_rate", "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout
-    fps = probe.strip().split("\n")[0] or "30"
-    with tempfile.TemporaryDirectory(dir=pathlib.Path(dst).parent) as td:
-        td = pathlib.Path(td)
-        listing = []
-        for k, (s, e) in enumerate(segs):
-            d = e - s
-            part = td / f"p{k:04d}.mp4"
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-i", str(src), "-t", f"{d:.3f}",
-                            "-af", f"afade=t=in:st=0:d={fade},afade=t=out:st={max(0, d - fade):.3f}:d={fade}",
-                            "-r", fps, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-                            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(part)], check=True)
-            listing.append(f"file '{part.name}'")
-        (td / "list.txt").write_text("\n".join(listing) + "\n")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(td / "list.txt"),
-                        "-c", "copy", "-movflags", "+faststart", str(dst)], check=True)
+    """Video: one pass with a frame-index select (frame exact, low memory). Audio: sliced with numpy at the same
+    frame-aligned instants (+ tiny fades), then muxed once — no per-segment AAC priming, so no A/V drift."""
+    fps, rate = probe_fps(src)
+    dst = pathlib.Path(dst)
+    tmpv = dst.with_suffix(".v.mp4")
+    tmpa = dst.with_suffix(".a.wav")
+    expr = "+".join(f"between(n,{round(s * fps)},{round(e * fps) - 1})" for s, e in segs)
+    script = dst.with_suffix(".select.txt")
+    script.write_text(f"select='{expr}',setpts=N/FRAME_RATE/TB")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-filter_script:v", str(script), "-an",
+                    "-r", rate, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", str(tmpv)],
+                   check=True)
+    script.unlink()
+    sr = 48000
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-map", "0:a:0", "-ac", "2", "-ar", str(sr),
+                          "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    audio = np.frombuffer(raw, np.float32).reshape(-1, 2)
+    parts = []
+    fl = int(sr * fade)
+    for s, e in segs:
+        x = audio[int(round(s * sr)):int(round(e * sr))].copy()
+        if len(x) > 2 * fl:
+            x[:fl] *= np.linspace(0, 1, fl)[:, None]
+            x[-fl:] *= np.linspace(1, 0, fl)[:, None]
+        parts.append(x)
+    out = np.concatenate(parts) if parts else np.zeros((0, 2), np.float32)
+    import wave
+    with wave.open(str(tmpa), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmpv), "-i", str(tmpa), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(dst)], check=True)
+    tmpv.unlink()
+    tmpa.unlink()
 
 
 def main():
@@ -229,6 +261,7 @@ def main():
     words = words_from(result)
 
     segs, cuts, thr = plan_cuts(words, audio, dur, a)
+    segs = snap(segs, probe_fps(src)[0])          # frame-aligned so audio/video cuts coincide exactly
     new_dur = sum(e - s for s, e in segs)
     print(f"{src.name}: {dur:.2f}s -> {new_dur:.2f}s  (-{dur - new_dur:.2f}s, {len(cuts)} cuts, quiet<{thr:.1f} dBFS)")
     for cs, ce, kind in cuts:

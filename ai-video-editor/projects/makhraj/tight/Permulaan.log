@@ -1,4 +1,4 @@
-Permulaan.mp4: 407.53s -> 332.03s  (-75.50s, 52 cuts, quiet<-27.1 dBFS)
+Permulaan.mp4: 407.53s -> 332.05s  (-75.48s, 52 cuts, quiet<-27.1 dBFS)
   cut   49.98 -   50.51  (0.53s pause)
   cut   73.29 -   73.56  (0.27s pause)
   cut   89.00 -   90.52  (1.52s pause)
@@ -51,4 +51,3 @@ Permulaan.mp4: 407.53s -> 332.03s  (-75.50s, 52 cuts, quiet<-27.1 dBFS)
   cut  401.32 -  401.88  (0.56s pause)
   cut  402.78 -  403.40  (0.62s pause)
   cut  406.71 -  407.53  (0.82s pause)
-wrote projects/makhraj/tight/Permulaan.mp4
