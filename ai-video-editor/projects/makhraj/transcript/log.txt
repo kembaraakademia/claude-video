@@ -1,2 +1,179 @@
 /usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
   warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+== Permulaan
+0.0-7.8: Assalamualaikum, hari ini saya nak kongsikan secara ringkas tentang makhrajul huruf iaitu tempat keluar huruf-huruf Arab.
+8.5-12.1: Secara asasnya terdapat 5 makhraj huruf yang utama.
+12.6-23.9: Yang pertama al-khaisyum yang bermaksud rongga hidung. Ianya khusus bagi huruf nun dan mim untuk menghasilkan bunyi dengung iaitu runnah.
+23.9-28.0: Yang kedua Al-Jawf iaitu rongga mulut
+28.0-31.1: Ianya melibatkan huruf Alif, Waw dan Ya
+31.1-35.8: Yang dikenali sebagai huruf Mat bagi menghasilkan bacaan yang panjang
+35.8-39.7: Yang ketiga Al-Halq iaitu kerongkong
+39.7-42.4: Ianya terbahagi kepada tiga bahagian
+42.4-45.5: Yang pertama di bahagian pangkal kerongkong
+45.5-49.5: Iaitu untuk huruf Hamzah dan juga Ha
+49.5-53.1: Yang kedua di bahagian tengah kerongkong
+53.1-56.6: yang melibatkan huruf ha dan juga ain
+56.6-60.4: manakala yang terakhir di bahagian hujung kerongkong
+60.4-63.7: untuk huruf ghain dan juga khaw
+63.7-67.1: Yang keempat, alisan iaitu lidah
+67.1-70.4: Ini adalah mahras yang paling banyak hurufnya
+70.4-75.9: diantaranya huruf qaf, kaf, jim, shin
+75.9-79.5: Yang terakhir pula ialah asyapatain
+79.5-81.8: iaitu kedua-dua bibir
+81.8-84.3: Huruf bagi asyapatan pula ialah
+84.3-88.7: Fa, Waw, Bah dan juga Mim
+90.9-93.7: Dengan memahami kelima-lima makhraj huruf ini
+93.7-98.5: InsyaAllah sebutan Arab dan bacaan Al-Quran kita akan menjadi lebih jelas
+98.5-100.2: Itu sahaja daripada saya
+100.2-101.0: Terima kasih
+101.0-102.5: Barakallahu fikum
+103.3-104.1: Assalamualaikum
+104.1-106.8: Hari ini saya akan menemubual saudara di depan saya
+106.8-109.3: Saya Adam Darwish bin Cik Azhar
+109.3-111.2: daripada Fakulti FIT
+111.2-113.7: course engineering product
+113.7-115.3: ok hari ni saya akan
+115.3-117.0: tanya tentang
+117.0-119.1: huruf H dengan Hamzah
+119.1-122.0: dari segi sebutan dia dan perbezaan dia
+122.0-122.5: baik
+122.5-124.9: ok yang pertama saya nak awak baca
+124.9-126.7: kat bawah ni contoh kat bawah ni
+126.7-127.7: daripada huruf H
+127.7-128.2: ok
+130.0-130.7: mahar
+130.7-132.7: dan huda
+133.6-135.1: mahar dan huda
+135.1-137.3: ok saya nak awak baca yang ni pula
+137.3-138.0: ok
+138.0-148.0: Ha-hi-hu-ha-ni-han-na-mi-na-mu-hi-ma-hi-han-ha-hi-ha
+148.9-152.0: Selepas ni saya nak awak baca contoh daripada huruf Hanzah tak?
+152.0-152.8: Ok baik
+153.5-157.2: Sa-a-la-am-run
+157.2-159.2: Sa-a-la-am-run
+160.0-162.0: Ok, mesti awak baca contoh sini pula
+162.0-162.4: Ok
+162.4-174.3: Okay. A, I, U, A, N, I, N, N, I, M, I, M, I, N, A, I, A.
+175.2-180.0: Berdasarkan bacaan tadi, benda yang awak rasa perbezaan antara huruf H dengan Hamzah?
+180.2-188.0: Okay. Bagi pendapat saya, untuk perkataan ataupun huruf H ni, dia lebih mengeluarkan angin daripada tekak.
+188.0-189.8: Kalau daripada Hamzah ni
+189.8-191.8: Dia kurang angin keluar
+191.8-192.6: Daripada tekak
+192.6-196.5: Yang awak kata tadi betul lah
+196.5-198.6: Cumanya saya nak tambah sedikit
+198.6-200.3: Dekat mana dia keluar
+200.3-201.7: Huru Hamzah dengan Han ni
+201.7-202.3: Dekat mana dia keluar
+202.3-203.7: Hamzah dengan Han ni
+203.7-205.2: Dia keluar dekat pangkal halkum
+205.2-206.7: Macam dekat tengah halkum ni
+206.7-208.0: Macam huru Ain
+208.7-209.8: Ain Ha
+211.6-212.3: Lepas tu
+212.3-214.7: Dan cara dia keluar tu berbeza
+214.7-215.9: Macam untuk Ha ni
+215.9-219.4: Dia keluar dengan menahan sedikit aliran udara
+219.4-220.9: Dan bunyi dengan lembut je
+220.9-223.0: Kalau macam Hamzah ni
+223.0-226.5: Dia berhenti sejenak aliran udara tu
+226.5-227.9: Dan bunyi dia jelas
+227.9-229.8: Dan ada sedikit getaran
+229.8-231.4: Kalau macam Hanid tak ada
+231.4-232.9: Kalau Hamzah ni ada getaran
+232.9-233.9: Faham?
+235.0-236.9: Itu sahaja sesi kita hari ni
+236.9-237.5: Terima kasih banyak
+237.5-240.3: Kerana sedih meluangkan masa
+240.3-241.8: Untuk saya interview
+241.8-245.6: viewer. Bismillahirrahmanirrahim. Assalamualaikum warahmatullahi
+245.6-249.2: wabarakatuh. Bersama saya pelajar. Nama saya Ahmad Nur
+249.2-252.2: Muhammad Syah bin Alawi dari Fakulti Undang-Undang dan Hubungan
+252.2-256.6: Antarabangsa. Okey saya nak minta awak baca huruf Hamzah
+256.6-261.2: dengan huruf H. Jadi saya nak awak tahu perbezaan di antara
+261.2-265.9: sebutan huruf Hamzah dan huruf H. Alright boleh. Okey. Yang
+265.9-269.8: pertama sekali saya nak minta awak baca sa'alah dengan amru.
+271.7-273.5: Sealah amru
+273.5-276.2: Sealah amru
+276.2-278.8: Saya nak minta awak baca ni pula
+280.1-281.0: Aiu
+281.0-282.5: Ania
+282.5-284.0: Namina
+284.0-286.5: Mu'imai'an
+286.5-287.3: Aia
+287.3-290.8: Yang kedua saya nak suruh awak bandingkan
+290.8-292.6: Sebutan huruf Hamzah tu dengan
+292.6-294.2: Jadi baca ni dulu
+294.2-295.2: Mahru
+296.3-297.1: Dengan huda
+298.8-299.7: Mahro
+299.7-300.9: Dengan Huda
+300.9-301.3: Huda
+302.3-303.5: Hahi hu
+303.5-304.6: Hani
+304.6-306.0: Hani ha
+306.0-307.0: Hani ha
+307.0-307.9: Hani ha
+307.9-309.1: Namina
+309.1-310.2: Muh
+310.2-310.7: Muh
+310.7-312.1: Himahihan
+312.1-313.3: Hahi ha
+313.3-317.1: Okey berdasarkan bacaan yang awak baca tadi
+317.1-317.9: Saya nak tanya
+317.9-319.5: Berkenaan dengan bacaan tersebut
+319.5-321.8: Apa yang awak rasa beza Hamzah dengan Huruha
+321.8-323.9: Pada pendapat saya
+323.9-334.5: saya tidak nampak, kurang perbezaan tapi cara sebutan yang berbeza untuk Hamzah berlakunya getaran pada tekak.
+334.6-340.9: Tapi untuk Hak, tidak berlaku getaran tapi berasa laluan angin sahaja.
+341.5-345.1: Okay, betul. Berkenaan dengan teori itu tersebut.
+346.2-350.1: Tapi dia kurang tepat sebab dia kurang sikit.
+350.1-353.0: Yang pertama tadi kita kena tahu pada sebutan
+353.0-354.3: Orang Hamzah ni dia pada
+354.3-356.0: Pangkal kerongkong
+356.0-358.9: Dia ada getaran pada
+358.9-360.0: Peti suara kita
+360.0-362.9: Dia ada getaran tapi
+362.9-364.9: Laluan udara
+364.9-366.6: So betul lah apa yang awak cakap tu
+366.6-367.9: So dari sudut tu
+368.7-370.8: Cara sebutan dia
+370.8-372.9: Proses sebutan dia adalah yang pertama Hamzah
+372.9-374.1: Dia berlaku getaran dulu
+374.9-377.0: Getaran dan terus keluar
+379.1-379.9: Terus keluar
+379.9-383.5: Tapi kalau hal ni dia tak keluar secara tiba-tiba. Dia hanya
+383.5-389.1: keluar direct je. Secara laluan udara. Getaran udara tu
+389.1-393.6: getaran peti suara terus. So itulah proses yang perlu kita
+393.6-397.6: tahu. Untuk keluar sebutan yang tepat. Okey baik. Terima kasih
+397.6-402.2: kepada Ammar telah menerima temuan buat kita. Okey baik.
+402.3-405.0: Sama-sama. Assalamualaikum warahmatullahi wabarakatuh.
+405.2-406.9: Waalaikumsalam warahmatullahi wabarakatuh.
+/usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+== AIN_1
+0.0-4.4: Assalamualaikum warahmatullahi wabarakatuh. Hari ini saya bersama dengan
+4.4-11.4: Najani Binti Muhammad Zawawi daripada kursus Bahasa Melayu Contemporary dengan Media Interactive.
+/usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+== AIN_2
+0.0-6.7: Okey, pada hari ini saya ingin berkongsikan sedikit tentang ilmu makhrajul huruf.
+6.8-12.9: Makhrajul huruf ialah tempat keluarnya bunyi huruf hijaiyah apabila kita nak sebut.
+13.9-22.3: Secara khususnya, saya akan menerangkan tentang dua huruf yang mempunyai tempat keluar huruf yang sama.
+22.3-30.9: Tapi, mereka mempunyai perbezaan dari segi cara sebutan iaitu huruf H dan H
+31.5-38.0: Jadi, saya nak tanya sebelum itu saudari pernah mendengar tak tentang kedua-dua huruf ini?
+38.8-38.9: Pernah
+38.9-39.6: Pernah
+39.6-40.7: Okeylah
+/usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+== AIN_3
+0.0-11.7: Baiklah, hari ini kita mulakan dengan huruf ha. Huruf ha ini keluar dari bahagian paling dalam tekak ataupun disebut sebagai aqsalhar.
+12.2-17.4: Aqsalhar ini adalah bahagian yang paling dalam dalam tekak. Cuba baca ha.
+17.4-33.2: Ha. Sebut. Ha. Okey. Jadi cara sebutan dia ialah dengan menahan sedikit aliran udara pada bahagian akhir tegak secara lembut dan menghasilkan bunyi seperti huruf hash.
+33.5-39.4: Ha. Kan? Okey. Jadi saya nak awak cuba baca contoh perkataan ini.
+40.8-42.9: Hudaya maharo.
+42.9-44.3: Nampak tak perbezaan?
+44.9-47.0: Nampak lembut kan bila kita baca?
+47.0-49.0: Huda maharab
+/usr/local/lib/python3.13/site-packages/whisper/transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")

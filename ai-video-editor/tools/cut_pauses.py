@@ -48,20 +48,22 @@ def words_from(result):
             for s in result["segments"] for w in s.get("words", [])]
 
 
-def quiet_mask(audio, hop=0.01):
-    """True where the 10 ms frame is quiet (adaptive threshold from the clip's own levels)."""
+def quiet_mask(audio, hop=0.01, rel_db=28.0):
+    """True where the 10 ms frame is quiet (adaptive threshold from the clip's own levels).
+    rel_db: how far below loud speech (90th percentile) counts as quiet. Lower it (e.g. 20) for
+    noisy/outdoor recordings where pauses still contain background sound."""
     n = int(SR * hop)
     frames = len(audio) // n
     rms = np.sqrt(np.mean(audio[: frames * n].reshape(frames, n) ** 2, axis=1) + 1e-12)
     db = 20 * np.log10(rms)
     speech = np.percentile(db, 90)
     floor = np.percentile(db, 10)
-    thr = max(floor + 6, speech - 28)          # quiet = well below speech, a bit above the noise floor
+    thr = max(floor + 6, speech - rel_db)      # quiet = well below speech, a bit above the noise floor
     return db < thr, hop, thr
 
 
 def plan_cuts(words, audio, dur, a):
-    quiet, hop, thr = quiet_mask(audio)
+    quiet, hop, thr = quiet_mask(audio, rel_db=a.quiet_db)
     protect = np.zeros_like(quiet)              # frames that belong to (padded) words
     drop = np.zeros_like(quiet)                 # frames of filler words to remove
     for (w, s, e) in words:
@@ -156,6 +158,8 @@ def main():
     ap.add_argument("--pad-start", type=float, default=0.10)
     ap.add_argument("--pad-end", type=float, default=0.15)
     ap.add_argument("--min-keep", type=float, default=0.15)
+    ap.add_argument("--quiet-db", type=float, default=28.0,
+                    help="pause = this many dB below loud speech (default 28; use ~20 for noisy outdoor audio)")
     ap.add_argument("--fillers", action="store_true", help="also remove filler words (err, emm, aaa...)")
     ap.add_argument("--dry-run", action="store_true", help="only print the cut list")
     a = ap.parse_args()
