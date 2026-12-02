@@ -24,6 +24,7 @@ HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent.parent
 RAW = ROOT / "raw_footage" / "ism_tafdhil"
 NORM = HERE / "norm"
+CLEAN = HERE / "clean"          # backdrop.py output: screen title replaced, trimmed to the cheer
 EXPORT = ROOT / "export"
 FONTS = ROOT / "assets" / "fonts"
 
@@ -261,7 +262,7 @@ def particles(cv, t, color=(255, 255, 255), n=40, seed=3):
 # ---------------------------------------------------------------- timeline
 def durations():
     return {g[0]: float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
-                                         "csv=p=0", str(NORM / f"{g[0]}.mp4")], capture_output=True,
+                                         "csv=p=0", str(CLEAN / f"{g[0]}.mp4")], capture_output=True,
                                         text=True).stdout) for g in GROUPS}
 
 
@@ -306,7 +307,7 @@ class Reader:
     def _open(self, n):
         if self.p:
             self.p.kill()
-        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{n / FPS:.3f}", "-i", str(NORM / f"{self.key}.mp4"),
+        self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{n / FPS:.3f}", "-i", str(CLEAN / f"{self.key}.mp4"),
                                    "-vf", f"scale={self.w}:{self.h},format=rgb24", "-f", "rawvideo", "-"],
                                   stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         self.n = n - 1
@@ -336,7 +337,15 @@ def _reader(key, w=W, h=H):
 
 
 # ---------------------------------------------------------------- scenes
-MONTAGE_SRC = [0.8, 1.2, 0.9, 1.5, 1.0, 1.3, 2.0, 1.1]     # where in each clip the montage shot is taken
+def cheer(key):
+    """(start, end) of the group's cheer inside its clean clip."""
+    import backdrop as B
+    a, b = B.WINDOWS[key]
+    vs = max(0.0, a - B.LEAD)
+    return a - vs, b - vs
+
+
+MONTAGE_SRC = [cheer(g[0])[0] + 0.05 for g in GROUPS]       # montage shot = start of each cheer
 
 
 def scene_montage(t):
@@ -605,11 +614,19 @@ def build_audio():
         if s["kind"] != "clip":
             continue
         key = GROUPS[s["i"]][0]
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(NORM / f"{key}.mp4"), "-af", "highpass=f=70",
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(CLEAN / f"{key}.mp4"), "-af", "highpass=f=70",
                               "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
         x = np.frombuffer(raw, np.float32).reshape(-1, 2).astype(np.float64)
-        x = x[: int((s["end"] - s["start"]) * SR)]
-        lv = meter.integrated_loudness(x) if len(x) > SR else -30
+        x = x[: int((s["end"] - s["start"]) * SR)].copy()
+        # keep only the cheer (group name + "mumtaz"); everything else is muted with short fades
+        ca, cb = cheer(key)
+        gate = np.zeros(len(x))
+        gate[int(max(0, ca - 0.05) * SR):int((cb + 0.25) * SR)] = 1
+        k_ = int(0.08 * SR)
+        gate = np.convolve(gate, np.ones(k_) / k_, mode="same")
+        x *= gate[:, None]
+        on = x[gate > 0.9]
+        lv = meter.integrated_loudness(on) if len(on) > SR * 0.5 else -30
         x *= 10 ** ((-15 - lv) / 20)
         f = int(0.03 * SR)
         x[:f] *= np.linspace(0, 1, f)[:, None]
