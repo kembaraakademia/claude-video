@@ -185,15 +185,17 @@ def sub_sprite(line):
 def bite(t, s):
     fr = grab(INTERVIEW, s["src"] + t)
     img = fr.convert("RGBA")
-    # gentle push-in for energy
-    z = 1.0 + 0.04 * clamp(t / max(0.1, s["end"] - s["start"]))
-    if z > 1.001:
-        img = img.resize((int(W * z), int(H * z)), Image.BICUBIC).crop(
-            (int((W * z - W) / 2), int((H * z - H) / 2), int((W * z - W) / 2) + W, int((H * z - H) / 2) + H))
-    lines = s["sub"]
-    for i, line in enumerate(lines):
-        sp = sub_sprite(line)
-        img.alpha_composite(sp, (int(W / 2 - sp.width / 2), int(H - 150 - (len(lines) - 1 - i) * 62 - sp.height / 2)))
+    # closer framing on Dr. Firdaus (left of centre in the wide shot) + slow push-in
+    z = 1.18 + 0.07 * clamp(t / max(0.1, s["end"] - s["start"]))
+    fx, fy = 0.44 * W, 0.47 * H                              # his position in the frame
+    cw, ch = W / z, H / z
+    x0 = clamp(fx - cw / 2, 0, W - cw)
+    y0 = clamp(fy - ch / 2, 0, H - ch)
+    img = img.transform((W, H), Image.EXTENT, (x0, y0, x0 + cw, y0 + ch), Image.BICUBIC)
+    for (l0, l1, line) in s["sub"]:                          # one line at a time, timed to the words
+        if l0 <= t < l1:
+            sp = sub_sprite(line)
+            img.alpha_composite(sp, (int(W / 2 - sp.width / 2), int(H - 140 - sp.height / 2)))
     rgb = img.convert("RGB")
     d = s["end"] - s["start"]
     k = min(1, t / 0.18, (d - t) / 0.18)                    # quick dip between soundbites
