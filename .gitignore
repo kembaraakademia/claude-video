@@ -20,3 +20,4 @@ ai-video-editor/projects/*/tight/*.v.mp4
 ai-video-editor/projects/*/tight/*.a.wav
 ai-video-editor/projects/*/norm/
 ai-video-editor/projects/*/clean/
+ai-video-editor/projects/*/transcript/*.wav
