@@ -1,4 +1,4 @@
-"""SUARA FBK teaser — Dr. Mohd Firdaus Yahaya, Timbalan Dekan (HEPA), FBK.
+"""SUARA FBK teaser — one guest per run (settings in guests.py: firdaus, salwa, ...).
 
 Follows the existing Suara FBK teaser (raw_footage/suara_fbk/firdaus_raw.mp4 = template from an earlier
 episode): its own logo / "MEMPERSEMBAHKAN · SUARA KEPIMPINAN · BERSAMA" opening and its
@@ -6,8 +6,8 @@ episode): its own logo / "MEMPERSEMBAHKAN · SUARA KEPIMPINAN · BERSAMA" openin
 soundbites are new. Original music + SFX. 1920x1080, 30 fps, -14 LUFS.
 
 usage:
-  python teaser.py preview 6,9,15      # QC stills -> export/qc/
-  python teaser.py render              # -> export/suara_fbk_teaser_firdaus.mp4
+  python teaser.py <guest> preview 6,9,15   # QC stills -> export/qc/
+  python teaser.py <guest> render           # -> export/suara_fbk_teaser_<guest>.mp4
 """
 import math
 import pathlib
@@ -21,7 +21,6 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent.parent
 TEMPLATE = ROOT / "raw_footage" / "suara_fbk" / "firdaus_raw.mp4"
-INTERVIEW = ROOT / "reference" / "dekan_rujukan.mp4"
 EXPORT = ROOT / "export"
 FONTS = ROOT / "assets" / "fonts"
 W, H, FPS = 1920, 1080, 30
@@ -33,14 +32,25 @@ F_XB = FONTS / "montserrat-latin-800-normal.woff"
 F_BL = FONTS / "montserrat-latin-900-normal.woff"
 F_SUB = FONTS / "poppins-latin-600-normal.woff"
 
-NAME = "DR. MOHD FIRDAUS YAHAYA"
-ROLE1 = "TIMBALAN DEKAN (HEPA)"
-ROLE2 = "FAKULTI BAHASA DAN KOMUNIKASI"
+from guests import GUESTS   # noqa: E402
 
-# soundbites from the interview: (start, end, subtitle lines) — filled after reviewing the transcript
-from soundbites import SOUNDBITES   # noqa: E402
+GUEST_ID = sys.argv.pop(1) if len(sys.argv) > 1 and sys.argv[1] in GUESTS else "firdaus"
+G = GUESTS[GUEST_ID]
+INTERVIEW = ROOT / G["interview"]
+SOUNDBITES = G["bites"]           # (start, end, [(l0, l1, subtitle line), ...]) in interview seconds
+# card text: name line(s) in cream 64px, then role lines in white 38px, typed one after another
+CARD_LINES = []
+_y, _d = 0, 0.15
+for _s in G["name"]:
+    CARD_LINES.append((_s, _d, _y, F_BL, 64, CREAM))
+    _y, _d = _y + 76, _d + 0.08 + len(_s) / 26
+_y += 8
+for _s in G["roles"]:
+    CARD_LINES.append((_s, _d, _y, F_XB, 38, WHITE))
+    _y, _d = _y + 56, _d + 0.06 + len(_s) / 40
+CARD_Y0 = 540 - (_y - 56 + 46) // 2
 
-CARD_DUR = 3.3
+CARD_DUR = G.get("card_dur", 3.3)
 DIP = 0.35
 TPL_OPEN = (0.0, 5.25)          # logo + MEMPERSEMBAHKAN + SUARA KEPIMPINAN + BERSAMA
 TPL_END = (19.7, 23.866)        # logo+tagline -> AKAN DATANG -> DIBAWAKAN OLEH
@@ -120,7 +130,7 @@ def grab(path, t, w=W, h=H):
 
 @lru_cache(None)
 def cutout():
-    im = Image.open(HERE / "assets" / "firdaus_cutout.png").convert("RGBA")
+    im = Image.open(HERE / "assets" / G["cutout"]).convert("RGBA")
     hh = int(H * 0.9)
     return im.resize((int(im.width * hh / im.height), hh), Image.LANCZOS)
 
@@ -152,23 +162,18 @@ def guest_card(t):
     img = Image.new("RGBA", (W, H), RED + (255,))
     ph = cutout()
     a = ease(t / 0.45)
-    px = int(W * 0.72 - ph.width / 2 + (1 - eout(t / 0.6)) * 40)
+    px = int(W * G["photo_cx"] - ph.width / 2 + (1 - eout(t / 0.6)) * 40)
     py = H - ph.height
     p = ph.copy()
     if a < 1:
         p.putalpha(p.getchannel("A").point(lambda v: int(v * a)))
     img.alpha_composite(p, (px, py))
     sparkles(img, t, px + ph.width / 2, py + ph.height * 0.38)
-    x0, y0 = 150, 470
-    s1 = typed(NAME, t - 0.15)
-    if s1:
-        img.alpha_composite(shadow(txt(s1, F_BL, 64, CREAM)), (x0 - 24, y0 - 24))
-    s2 = typed(ROLE1, t - 0.75)
-    if s2:
-        img.alpha_composite(shadow(txt(s2, F_XB, 38, WHITE)), (x0 - 24, y0 + 84 - 24))
-    s3 = typed(ROLE2, t - 1.25)
-    if s3:
-        img.alpha_composite(shadow(txt(s3, F_XB, 38, WHITE)), (x0 - 24, y0 + 140 - 24))
+    x0 = 150
+    for line, d0, dy, fp, size, col in CARD_LINES:
+        s_ = typed(line, t - d0, 26 if fp == F_BL else 40)
+        if s_:
+            img.alpha_composite(shadow(txt(s_, fp, size, col)), (x0 - 24, CARD_Y0 + dy - 24))
     rgb = img.convert("RGB")
     fade = ease((t - (CARD_DUR - 0.45)) / 0.45)              # dip to black like the template
     if fade > 0:
@@ -185,9 +190,10 @@ def sub_sprite(line):
 def bite(t, s):
     fr = grab(INTERVIEW, s["src"] + t)
     img = fr.convert("RGBA")
-    # closer framing on Dr. Firdaus (left of centre in the wide shot) + slow push-in
-    z = 1.18 + 0.07 * clamp(t / max(0.1, s["end"] - s["start"]))
-    fx, fy = 0.44 * W, 0.47 * H                              # his position in the frame
+    # closer framing on the guest + slow push-in
+    z0, z1 = G["zoom"]
+    z = z0 + (z1 - z0) * clamp(t / max(0.1, s["end"] - s["start"]))
+    fx, fy = G["focus"][0] * W, G["focus"][1] * H            # guest's position in the wide shot
     cw, ch = W / z, H / z
     x0 = clamp(fx - cw / 2, 0, W - cw)
     y0 = clamp(fy - ch / 2, 0, H - ch)
@@ -325,9 +331,10 @@ def build_audio():
             ev.append((x, key_click(), -12))
     card = next(s for s in SEGS if s["kind"] == "card")
     ev += [(card["start"] - 0.1, impact(), -4), (card["start"] + 0.15, shimmer(2.0), -8)]
-    for line_start, s_ in [(0.15, NAME), (0.75, ROLE1), (1.25, ROLE2)]:
+    for s_, line_start, _dy, fp, _sz, _c in CARD_LINES:
+        cps = 26 if fp == F_BL else 40
         for j in range(len(s_)):
-            ev.append((card["start"] + line_start + j / 26, key_click(), -16))
+            ev.append((card["start"] + line_start + j / cps, key_click(), -16))
     for s in SEGS:
         if s["kind"] == "bite":
             ev.append((s["start"] - 0.15, whoosh(0.35), -14))
@@ -350,9 +357,9 @@ def build_audio():
     for tag, mono in [("", voice + mus + sfx), ("_tanpa_muzik", voice + sfx)]:
         st = np.stack([mono, mono], 1)
         st = norm(st, -14)
-        p = EXPORT / f"_fbk{tag}.wav"
+        p = EXPORT / f"_fbk_{GUEST_ID}{tag}.wav"
         wavfile.write(p, SR, st.astype(np.float32))
-        lim = EXPORT / f"_fbk{tag}_l.wav"
+        lim = EXPORT / f"_fbk_{GUEST_ID}{tag}_l.wav"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-af",
                         "aresample=192000,alimiter=limit=0.84:attack=3:release=60:level=disabled,aresample=48000",
                         "-c:a", "pcm_s24le", str(lim)], check=True)
@@ -408,10 +415,10 @@ def main():
     if cmd == "preview":
         (EXPORT / "qc").mkdir(exist_ok=True)
         for ts in sys.argv[2].split(","):
-            render(float(ts)).save(EXPORT / "qc" / f"fbk_{float(ts):05.2f}.jpg", quality=90)
+            render(float(ts)).save(EXPORT / "qc" / f"fbk_{GUEST_ID}_{float(ts):05.2f}.jpg", quality=90)
             print("still", ts, seg_at(float(ts))["kind"])
         return
-    vid = EXPORT / "_fbk_video.mp4"
+    vid = EXPORT / f"_fbk_{GUEST_ID}_video.mp4"
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
                             "-pix_fmt", "yuv420p", str(vid)], stdin=subprocess.PIPE)
@@ -420,7 +427,7 @@ def main():
     enc.stdin.close()
     enc.wait()
     for tag, wav in build_audio().items():
-        out = EXPORT / f"suara_fbk_teaser_firdaus{tag}.mp4"
+        out = EXPORT / f"suara_fbk_teaser_{GUEST_ID}{tag}.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vid), "-i", str(wav), "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart",
                         str(out)], check=True)
